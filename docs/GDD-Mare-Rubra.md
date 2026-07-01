@@ -1515,4 +1515,586 @@ A região lendária (Seção 25). **Função:** endgame, clímax, finais.
 As regiões não têm "paredes": elas **sangram** umas nas outras (o azul esfria virando cinza; o cinza escurece virando abismo). Sinais ambientais avisam a mudança de região/perigo (cor da água, temperatura, fauna, som, comportamento da bússola). Cruzar uma fronteira profunda é sempre um momento de tensão deliberado.
 
 ---
+## 41. LISTA DE RECURSOS
+
+Organizados por origem e raridade. Cada recurso tem: fonte, região típica, usos, raridade.
+
+### 41.1 Madeira e Fibras
+- **Madeira comum:** derrubar árvores/coletar destroços flutuantes. Onipresente. Base de tudo (casco, módulos, munição, fogo).
+- **Madeira nobre (Carvalho-do-mar):** ilhas de floresta densa. Cascos e módulos resistentes.
+- **Madeira de coníferas (gélida):** ilhas frias. Resiste à umidade.
+- **Fibra vegetal:** plantas/palmeiras. Corda, pano, redes.
+- **Junco/palha:** mangues/praias. Telhado, cestos, isca.
+
+### 41.2 Tecidos e Couros
+- **Pano rasgado / Pano:** trapos, fibra tecida. Velas, roupas, bandagens.
+- **Lona resistente:** tear + fibra nobre. Velas melhores.
+- **Tecido tratado:** lona + óleo/resina (endgame). Velas anti-Mar-de-Sangue.
+- **Couro:** caça (javali, foca, lobo). Roupas, bolsas, reforços.
+- **Couro grosso (moréia/gigante):** criaturas grandes. Armaduras, trajes de mergulho.
+
+### 41.3 Minérios e Metais
+- **Pedra / Argila / Areia:** ilhas/praias. Fornos, tijolos, vidro, ferramentas toscas.
+- **Ferro:** cavernas/ilhas. Ferramentas, armas, canhões, pregos.
+- **Cobre:** cavernas. Ligas, condução (com órgão elétrico), decoração.
+- **Carvão:** vulcânicas/minas; ou carvão vegetal (forno). Combustível de forja.
+- **Sal:** evaporação/minas de sal. Conserva comida; moeda; alquimia.
+- **Obsidiana:** vulcânicas. Lâminas afiadíssimas, pontas.
+- **Enxofre / Salitre:** vulcânicas/cavernas. Pólvora.
+
+### 41.4 Recursos Marinhos
+- **Óleo de peixe:** processar peixes gordos/focas. Lanternas, combustível, tratamento de tecido, alquimia.
+- **Pérolas:** ostras (mergulho). Alto valor comercial, decoração, alquimia.
+- **Coral:** recifes (mergulho). Construção decorativa, alquimia, comércio.
+- **Escamas:** criaturas. Reforço leve, alquimia, trajes.
+- **Dentes de criatura:** predadores. Armas, ferramentas, troféus.
+- **Órgão elétrico:** enguia-elétrica. Energizar cristais/mecanismos.
+- **Tinta de polvo/lula:** cefalópodes. Tinta, alquimia (cegar/furtividade).
+
+### 41.5 Recursos Raros e Abissais
+- **Cristal marinho:** ruínas/fundo. Óptica (lanternas/luneta), mecanismos talassinos, ligas.
+- **Sangue abissal:** criaturas abissais/Mar de Sangue. Ligas abissais, alquimia poderosa, contrabando valioso.
+- **Metal enferrujado / Fragmentos de naufrágio:** destroços. Sucata (reaproveitar metal), esquemas por engenharia reversa.
+- **Metal abissal:** liga forjada (ferro + sangue abissal + cristal marinho) ou minério raro na Fenda. Casco/armas de endgame.
+- **Escama de sereia:** sereias. Anti-medo, itens lendários.
+- **Lágrima abissal / Voz cristalizada:** drops lendários de sereia/entidade. Itens únicos de endgame/finais.
+- **Relíquias talassinas:** ruínas. Valor, lore, esquemas do ápice.
+
+### 41.6 Recursos de Consumo
+- **Água doce** (chuva/filtro/fruta/poço/gelo/destilador).
+- **Ervas** (curativas, tóxicas, anti-medo, temperos) — por ilha/bioma.
+- **Cogumelos** (comida/veneno/alquimia) — florestas/cavernas.
+- **Frutas/Cocos** (comida + água) — tropicais.
+- **Ovos** (aves/tartaruga) — penhascos/praias.
+
+---
+
+## 42. LISTA DE ITENS
+
+### 42.1 Itens Iniciais (o kit do náufrago)
+Remo velho, faca enferrujada, cantil (quase vazio), pão duro, mapa rasgado, corda curta, isca simples, pedaços de madeira, pano rasgado. *Este é o ponto de partida universal.*
+
+### 42.2 Ferramentas
+Machado, picareta, martelo, faca (aço), serra, pá, gancho, vara de pesca, rede, arpão, bússola, luneta, kit de reparo, agulha de vela, balde, cantil reforçado, lanterna, pedra de amolar, frasco de pólvora (seca), destilador de bolso, âncora de mão, cavadeira de ostras, foice de ervas.
+
+### 42.3 Armas (resumo; detalhes Seções 19–20)
+Faca, adaga, cutelo, espada curta, sabre, machado de abordagem, lança, arpão de mão, maça improvisada, facas arremessáveis; pistola de pólvora, mosquete antigo, bacamarte, pistola de rotação; e navais: canhão leve/médio/giratório, balista, barris explosivos, bombas de fumaça/incendiárias.
+
+### 42.4 Trajes e Vestuário
+Trapos, roupa de marinheiro, roupa térmica, roupa leve, roupa impermeável, capa de chuva, botas de convés (antiderrapante), luvas de trabalho, chapéu de sol, gorro de lã; trajes de mergulho (máscara, pesos, roupa reforçada, equip. de pressão, armadura abissal); Traje Rubro (endgame). Acessórios: cinto de bolsas, amuleto anti-medo, tampões de cera.
+
+### 42.5 Consumíveis
+- **Comida** (ver Seção 43): crua, cozida, conservada, pratos.
+- **Bebidas:** água, sopa quente, chá de ervas, rum (comum/corajoso), grog.
+- **Remédios:** bandagem, tala, antisséptico, pomada de queimadura, remédio de febre/infecção, antídoto, tônico de energia.
+- **Alquímicos:** tintura anti-medo, óleo (lanterna/tratamento), veneno de lâmina, poção de fôlego (mergulho), estimulante de foco.
+- **Utilidade:** isca (comum/rara), tocha, sinalizador, corda, prego.
+
+### 42.6 Munição
+Pólvora, cartuchos, balas de chumbo/ferro, projéteis de canhão (bala, corrente, incendiário, metralha), virotes de balista, arpões (leve/pesado/abissal), barris explosivos.
+
+### 42.7 Itens de Valor / Troféu / Missão
+Pérolas, coral bruto/lapidado, relíquias talassinas (vários tipos), troféus de criatura (dente/escama/óleo/olho), fragmentos de mapa, esquemas/plantas, cartazes coletados, itens de missão (o mapa rasgado, o Mapa de Sangue, a Bússola Rubra, a Voz Cristalizada), moedas (coroas salgadas), itens de contrabando.
+
+### 42.8 Itens Lendários (endgame/finais)
+Mapa de Sangue, Bússola Rubra, Sino de Ruptura, Lanterna Anti-Sereia, Coração de Metal Abissal (núcleo de casco), Lágrima da Mãe Vermelha, Voz de Véu Negro, e o(s) artefato(s) do selo da fenda (chave dos finais 5/7/10).
+
+---
+
+## 43. LISTA DE RECEITAS
+
+Amostra representativa por estação (o jogo terá centenas; estas definem o padrão). Formato: **Resultado ← ingredientes @ estação.**
+
+### 43.1 Sobrevivência Básica (à mão / mesa simples)
+- Bandagem ← pano @ à mão.
+- Isca ← minhoca/peixe pequeno/carne @ à mão.
+- Corda ← 3 fibra @ à mão.
+- Tábua ← 1 madeira @ mesa simples.
+- Tocha ← madeira + pano + óleo @ à mão.
+- Cantil reforçado ← couro + cantil + resina @ mesa simples.
+
+### 43.2 Comida (fogão / defumador / forno)
+- Peixe grelhado ← peixe + fogo @ fogão.
+- Ensopado de peixe ← peixe + água + erva + (batata/raiz) @ fogão (buff: saciedade+calor).
+- Sopa marítima ← caranguejo + algas + peixe + água @ fogão (buff: calor forte).
+- Carne assada ← carne de javali + fogo @ fogão.
+- Carne seca ← carne + sal @ defumador (dura muito).
+- Peixe defumado ← peixe + fumaça @ defumador (dura muito).
+- Conserva ← comida + sal + pote @ forno/mesa (longa duração).
+- Pão ← farinha + água + fogo @ forno.
+- Ovos cozidos ← ovos + água @ fogão.
+- Prato de taverna "Fartura do Porto" ← peixe fino + carne + legumes + tempero @ fogão (buff: Condição de Capitão).
+- Grog ← rum + água + limão-do-mar @ mesa (reduz enjoo/frio, leve embriaguez).
+
+### 43.3 Água (filtro / destilador)
+- Água limpa (básica) ← água do mar @ filtro (lento).
+- Água pura ← água do mar @ destilador (rápido, mais volume).
+- Álcool ← frutas/grãos @ destilador (antisséptico/bebida).
+- Óleo refinado ← óleo de peixe @ destilador.
+
+### 43.4 Metal e Vidro (forja / forno)
+- Barra de ferro ← minério de ferro + carvão @ forja.
+- Prego ← barra de ferro @ forja.
+- Peça de casco (metal) ← 2 barras + prego @ forja.
+- Vidro ← areia @ forno (luneta, lanterna, frascos).
+- Carvão vegetal ← madeira @ forno.
+- Lâmina de aço ← ferro + carvão (têmpera) @ forja.
+- Metal abissal ← barra de ferro + sangue abissal + cristal marinho @ forja abissal (endgame).
+
+### 43.5 Armas e Munição (bancada de armas / munição)
+- Sabre ← lâmina de aço + couro + madeira @ bancada de armas.
+- Arpão pesado ← 2 barras + madeira nobre + corda @ bancada de armas.
+- Pólvora ← enxofre + carvão + salitre @ bancada de munição.
+- Cartucho ← pólvora + pano + bala @ bancada de munição.
+- Bala de canhão ← ferro fundido @ forja/munição.
+- Barril explosivo ← barril + pólvora + estopim @ bancada de munição.
+- Bomba de fumaça ← pote + enxofre + junco + tinta @ bancada de munição.
+- Munição abissal ← bala + sangue abissal @ bancada abissal (dano vs. criaturas).
+
+### 43.6 Velas e Tecido (tear)
+- Vela pequena ← 4 lona @ tear.
+- Vela resistente ← 6 lona + corda @ tear.
+- Velas tratadas ← vela resistente + óleo + escama @ tear (Mar de Sangue).
+- Roupa térmica ← couro + lã + fibra @ tear.
+- Rede de pesca ← corda + fibra @ tear.
+
+### 43.7 Alquimia Marítima (mesa de alquimia)
+- Antídoto ← erva-do-sal + água @ alquimia.
+- Remédio de infecção ← álcool + erva + óleo @ alquimia.
+- Tintura anti-medo ← escama de sereia + rum + erva-calma @ alquimia (reduz Tensão).
+- Poção de fôlego ← alga + óleo de peixe + erva @ alquimia (mergulho mais longo).
+- Veneno de lâmina ← peixe-pedra/tinta + erva tóxica @ alquimia.
+- Óleo anti-corrosão ← óleo refinado + sal + cristal @ alquimia (proteger metal/pólvora).
+
+### 43.8 Módulos e Estruturas (mesa avançada)
+- Barril ← tábuas + aros de ferro @ mesa avançada.
+- Baú ← tábuas + prego + dobradiça @ mesa simples.
+- Bomba d'água ← peças de metal + madeira + couro @ mesa avançada (baldear rombos).
+- Guindaste pequeno ← madeira nobre + corda + peças de metal @ mesa avançada.
+- Sino de tempestade ← metal + cristal @ forja/mesa (alerta de clima).
+- Lanterna abissal ← vidro + cristal marinho + óleo + metal @ mesa avançada.
+- Sino de ruptura ← metal abissal + cristal + órgão elétrico @ forja abissal.
+
+### 43.9 Descoberta e Escalonamento
+Receitas simples são intuitivas (combinar o óbvio revela); complexas exigem esquema (compra/sucata/lore/tripulação). A "árvore" de receitas mapeia toda a progressão de craft (Seção 8.4) e conecta cada sistema de sobrevivência à sua solução.
+
+---
+
+## 44. LISTA DE UPGRADES
+
+Melhorias que o jogador busca, agrupadas por alvo. (Cruzar com Seções 7, 22, 27, 28.)
+
+### 44.1 Upgrades de Barco (estrutura)
+Casco: reforço de tábuas → chapeamento de ferro → casco reforçado → **metal abissal**. Estabilidade: quilha melhorada, lastro, amuradas. Velocidade: mastro maior, velas melhores, casco liso. Autonomia: tanques de água, depósito, hortas de bordo. Defesa: placas laterais, proteções anti-abordagem, revestimento anti-sereia, revestimento contra pressão.
+
+### 44.2 Upgrades de Módulos
+Mesa simples → avançada; forja → forja abissal; fogão → cozinha completa; filtro → destilador; lanternas → lanterna abissal; bússola de bordo → bússola rubra; mesa de mapas básica → cartografia avançada; estação de mergulho → sino de mergulho pressurizado.
+
+### 44.3 Upgrades de Armamento
+Canhão leve → médio → abissal; adicionar bordadas (mais canhões); balistas; munição avançada; miras/afustes melhores (reduzem penalidade de balanço).
+
+### 44.4 Upgrades Pessoais
+Ferramentas (tosca→ferro→aço→abissal), armas (idem + modificadores), bolsas (capacidade), trajes de mergulho (10 tiers), roupas (térmica/impermeável/leve), luneta/bússola, kit de reparo avançado.
+
+### 44.5 Upgrades de Habilidade (skills implícitas)
+Pulmão (mergulho), pernas de mar (enjoo), pontaria, força (carga), constituição (frio/doença), liderança (moral da tripulação), coragem (resistência à Tensão). Sobem pelo uso e por itens/treino.
+
+### 44.6 Upgrades de Tripulação/Base
+Recrutar especialistas, treinar tripulação (moral/habilidade), melhorar acomodações (moral), estabelecer uma "casa" numa vila aliada (baú de estoque seguro, ponto de respawn, descontos).
+
+### 44.7 A Grande Escada (marcos memoráveis)
+Primeiro canhão; primeira cabine; primeiro mergulho profundo; primeiro casco reforçado; primeira lanterna abissal; primeiro pedaço de metal abissal; "A Rubra-Vigília" completa. Cada marco é um momento de orgulho projetado — o jogo celebra (visual/som/comentário de tripulação) essas conquistas.
+
+---
+## 45. LISTA DE INIMIGOS (não-chefes)
+
+### 45.1 Humanos
+- **Pirata Grumete:** fraco, em número; faca/pistola tosca. Trigo do combate humano.
+- **Pirata Abordador:** gancho, cutelo, agressivo no convés.
+- **Pirata Artilheiro:** opera canhões inimigos; alvo prioritário.
+- **Pirata Arpoador:** prende seu barco; controla o engajamento.
+- **Pirata Bombardeiro:** barris/fumaça; caótico.
+- **Pirata Atirador:** mosquete/bacamarte à distância.
+- **Contrabandista Armado:** defende carga ilegal; luta suja.
+- **Fanático do Culto:** desesperado, sem medo (não foge), usa venenos/ritual; mais forte perto de altares.
+- **Caçador de Recompensa (contra o jogador):** NPC competente que persegue jogadores procurados; equipamento decente, tática real.
+- **Guarda de Vila hostil / Soldado da Marinha:** só inimigos se o jogador for criminoso; disciplinados, em formação.
+- **Nativo Hostil (Ilhas Selvagens):** emboscada com lança/arco/veneno; conhece o terreno.
+
+### 45.2 Fauna Terrestre
+Javali (investida), lobo (matilha, flanqueia), urso (lento, devastador), cobra (veneno), macaco (ladrão, distração), aves marinhas agressivas (ninhos), insetos/enxames (doença), lagarto grande (ilhas vulcânicas).
+
+### 45.3 Fauna Marinha Hostil (não-chefe)
+Ver Bestiário (Seção 24): tubarões, enguias elétricas, moréias, caranguejos gigantes, polvos/lulas, peixe-pedra, água-viva, peixe-cego, predador-que-segue-a-luz, imitador-de-som, tentáculos, sereias comuns (isca/caçadora/corista).
+
+### 45.4 Comportamento de IA (princípios)
+Inimigos têm percepção (visão/audição/luz), estados (patrulha→alerta→combate→fuga/rendição), moral (podem fugir/render), coordenação (bandos flanqueiam, frotas manobram), e reação ao ambiente (usam tempestade, escuro, terreno). O objetivo: encontros que parecem inteligentes e situacionais, não bonecos de tiro.
+
+---
+
+## 46. LISTA DE CHEFES (visão geral)
+
+Os chefes são picos de tensão, cada um ensinando/testando um sistema e entregando lore + espólio único. Três famílias: **Piratas** (humanos, combate naval/abordagem), **Marítimos** (criaturas grandes, caça), **Abissais** (horror/endgame). Todos têm: fases, fraqueza telegrafada, arena/contexto, e recompensa memorável.
+
+---
+
+## 47. CHEFES MARÍTIMOS (criaturas)
+
+### 47.1 **Quebra-Casco, o Rei-Caranguejo** (Arquipélago Verde / cavernas costeiras)
+Caranguejo colossal que guarda uma caverna-tesouro. Fase 1: pinças e investida (destruir/atordoar as pinças). Fase 2: enfurecido, desmorona a caverna (esquivar quedas). Fraqueza: articulações sob a carapaça após atordoamento. **Espólio:** carapaça-escudo, muita carne, primeira relíquia. Ensina: combate contra grandes, uso do ambiente. Chefe "iniciante", em terra/raso.
+
+### 47.2 **A Mãe-Elétrica** (Mar Cinzento)
+Enguia-elétrica gigante num naufrágio inundado. Descarrega o campo (não tocar a água energizada; usar plataformas secas). Fraqueza: órgão elétrico exposto ao descarregar. **Espólio:** órgão elétrico maior, couro, esquema (energizar cristais). Ensina: gestão de posicionamento/ambiente elétrico.
+
+### 47.3 **Náglfar, a Que-Enrola** (Abismo Azul, evento naval)
+Serpente-marinha que enrosca e esmaga o casco. Combate naval + convés: cortar os anéis (balista/arpão/machado), evitar a cabeça. Fase final: bote total (recolher velas, manobra). **Espólio:** couro de serpe, dente grande, óleo raro. Ensina: combate naval contra criatura, reparo sob pressão.
+
+### 47.4 **O Roedor-de-Casco** (Fenda Negra; ligado a Kael)
+Leviatã-menor que ataca por baixo, mordendo a quilha; some e volta (o pavor do "onde está?"). Iscar com som/luz para prever o bote; arpões pesados o prendem para a janela de dano. Clímax da missão de Kael. **Espólio:** dente/escama/sangue abissal, esquema anti-criatura. Ensina: caça abissal, uso de arpão pesado, nervos.
+
+### 47.5 **Boca-do-Fundo** (Abismo profundo)
+Peixe-colossal cuja boca engole barcos pequenos; emerge do breu. Evasão de investidas de boca aberta; atacar o interior/guelras quando "boceja". **Espólio:** material colossal, relíquia engolida, lore. Ensina: escala e evasão, respeito ao abismo.
+
+---
+
+## 48. CHEFES PIRATAS (humanos)
+
+### 48.1 **Barba-de-Ferro, o Saqueador de Docas** (Mar dos Corsários)
+Chefe de nível inicial-médio. Chalupa armada + tripulação numerosa; ataca ao amanhecer. Batalha naval → abordagem. Fraqueza: previsível, sem tática de tempestade. **Espólio:** recompensa, esquema de canhão, seu sabre. Ensina: primeira batalha naval de chefe, abordagem.
+
+### 48.2 **Mira das Marés, a Afundadora** (Mar dos Corsários / Enseada da Âncora Partida)
+Capitã carismática, galeão veloz, tática real (usa vento, arpões, fumaça). Pode ser **inimiga, aliada ou rota pirata** conforme escolhas. Como chefe: duelo de manobra e canhão, depois duelo pessoal de sabre no convés (ela respeita quem luta bem). **Espólio/desfecho:** aliança (tripulante/rota pirata), ou sua bandeira/navio. Ensina: combate naval avançado, escolha moral, duelo.
+
+### 48.3 **O Açougueiro do Arquipélago Cinzento** (Mar Cinzento)
+Pirata brutal que caça na neblina; luta de emboscada em visibilidade zero (áudio-dependente). Terror humano. Fraqueza: o próprio hábito (padrões sonoros previsíveis). **Espólio:** recompensa alta, machado do Açougueiro, fim de um terror regional. Ensina: combate por som, tensão de neblina.
+
+### 48.4 **Almirante Renegado Halsen** (Rota da Marinha / endgame do crime)
+Ex-Marinha caído; nau de guerra pesada, tripulação disciplinada, munição especial. A batalha naval mais difícil "humana". Fase final: abordagem contra a elite dele. **Espólio:** navio de guerra (captura), equipamento militar, lore da conspiração. Ensina: domínio pleno do combate naval, ápice do sistema de crime/lei.
+
+### 48.5 **Corsário Dax, o Rival** (aparições múltiplas → confronto opcional)
+O rival recorrente; sua embarcação evolui junto com a do jogador (sempre um par à altura). Confronto(s) que podem terminar em morte, aliança ou respeito. **Espólio/desfecho:** varia (aliado no Mar de Sangue, ou seu navio/relíquia). Ensina: espelho competitivo, rivalidade emocional.
+
+---
+
+## 49. CHEFES ABISSAIS (endgame / horror)
+
+### 49.1 **A Sereia de Véu Negro** (Fenda Negra → Mar de Sangue)
+Não é um chefe de HP convencional — é um **duelo psicológico e físico**. Fases: (1) o Canto (resistir à Tensão, não seguir a voz, usar lanterna/revestimento anti-sereia); (2) a Ilusão (arena distorcida, alucinações, distinguir real do falso); (3) a Revelação (a forma monstruosa ataca o convés/nadador; arpões abissais + munição abissal + coragem). Ela **fala** durante a luta (manipulação, verdades venenosas). **Espólio:** Voz de Véu Negro (item lendário), escama lendária, e escolhas de final (destruí-la, aprisioná-la, pactuar). Ensina: o sistema anti-sereia, o horror inteligente, a fronteira do endgame.
+
+### 49.2 **O Bloop** (Silêncio Vermelho, Mar de Sangue)
+Uma **presença** mais que um inimigo: um leviatã tão vasto que raramente se vê inteiro. Anunciado por um som grave que enche o mundo (o "bloop"). Encontro de sobrevivência: não se "mata" facilmente — evitar, distrair, sobreviver à sua passagem; ferrá-lo o suficiente para que mergulhe. Opcionalmente caçável no ápice (missão dos Caçadores de Leviatãs). **Espólio:** materiais colossais únicos, título "Matador do Bloop", lore. Ensina: escala sublime, terror, humildade.
+
+### 49.3 **O Coro Afogado** (Correntes de Sangue)
+Enxame de sereias-coristas + servos do Culto num ritual. Canto amplificado (Tensão máxima); combate de área (defender o convés/tripulação, silenciar as coristas uma a uma, quebrar o ritual). Testa gestão de tripulação sob pânico. **Espólio:** materiais de sereia em quantidade, interromper/avançar plano do Culto (afeta finais). Ensina: combate de horda + moral da tripulação.
+
+### 49.4 **A Coisa que Sangra o Mar / A Mãe Vermelha** (A Fenda que Sangra — CHEFE FINAL)
+A entidade antiga. O clímax de tudo. Não é apenas um monstro: é um **evento de múltiplas fases** que reúne todos os sistemas do jogo:
+- **Fase 1 — A Aproximação:** navegar até a fenda através de defesas (leviatãs menores, tentáculos, ondas vermelhas, o mar tentando te repelir). Combate naval de sobrevivência com "A Rubra-Vigília".
+- **Fase 2 — O Despertar:** a entidade emerge (uma silhueta que redefine "colossal"); atacar pontos vitais expostos (canhões abissais, balistas, arpões) enquanto evita golpes que arrasam seções do barco; reparar sob fogo apocalíptico; manter a tripulação de não amotinar.
+- **Fase 3 — O Coração / A Escolha:** dependendo do caminho — descer/adentrar para atacar o "Coração Afogado" (mergulho supremo), ou usar o artefato do selo, ou aceitar o pacto. Aqui os **finais divergem** (Seção 33.6): matar (final 5), selar (final 7), pactuar (final 6), a revelação (final 9), a vigília (final 10), ou ser devorado (final 8).
+- **Presença:** ela distorce o mundo (a lore/finais), fala (ou não), e sua "morte" é ambígua por design — o jogo questiona se algo assim pode morrer.
+**Espólio/legado:** o final do jogo, o título "Lenda do Mar de Sangue", itens de New Game+ (ver DLC/roadmap), e um lugar permanente na história do Cinturão de Maré (o próximo mapa rasgado pode levar seu nome).
+
+### 49.5 Filosofia dos Chefes Abissais
+Menos "barra de HP", mais **experiência**: horror, escala, escolha e a sensação de que o jogador enfrentou algo maior que ele e sobreviveu (ou não). Cada chefe abissal é um momento que o jogador vai descrever para outras pessoas.
+
+---
+## 50. ROADMAP DE DESENVOLVIMENTO
+
+Fases de produção pragmáticas, do protótipo ao lançamento e além. Cada fase tem uma **pergunta central** que precisa ser respondida antes de avançar.
+
+### 50.1 Fase 0 — Protótipo / Vertical Slice (pergunta: *"É divertido navegar e sobreviver?"*)
+Foco no núcleo sensorial: física de barco (vela/leme/ondas/vento), 1 medidor de sobrevivência (sede) + pesca + coleta com gancho, 1 ilhota, 1 tempestade, câmera híbrida. Se navegar sob uma tempestade não for emocionante aqui, nada mais importa. **Métrica de sucesso:** o "só mais cinco minutos" já aparece.
+
+### 50.2 Fase 1 — MVP (ver Seção 51)
+O loop completo em escala mínima (Mar Inicial + primeira vila). Prova o jogo inteiro em miniatura.
+
+### 50.3 Fase 2 — Alpha (ver Seção 52)
+Amplitude de sistemas: 3–4 regiões, facções, combate naval, mergulho médio, craft profundo, primeiros chefes. Jogo "feio mas jogável de ponta a ponta" numa fatia grande.
+
+### 50.4 Fase 3 — Beta (ver Seção 53)
+Todas as regiões (incluindo Mar de Sangue), história completa, balanceamento, polimento, conteúdo secundário, performance. Content-complete → bug-fixing.
+
+### 50.5 Fase 4 — Lançamento (ver Seção 54)
+Polimento final, acessibilidade, localização, otimização, QA, marketing.
+
+### 50.6 Fase 5 — Pós-lançamento (ver Seção 55)
+Correções, quality-of-life, multiplayer cooperativo, DLCs/expansões, New Game+.
+
+### 50.7 Princípios de Produção
+- **Vertical antes de horizontal:** provar profundidade num pedaço antes de espalhar largura.
+- **O núcleo é sagrado:** navegar+sobreviver+construir tem de ser divertido sozinho, antes de qualquer feature.
+- **Cortar cedo:** features que não servem um pilar (Seção 4) morrem no papel.
+- **Playtest contínuo:** o medidor de Tensão e a curva de horror precisam de teste humano constante.
+
+---
+
+## 51. MVP JOGÁVEL
+
+O Produto Mínimo Viável prova o **loop inteiro em escala pequena**: uma tarde de jogo que contém, em miniatura, tudo o que o jogo completo será.
+
+### 51.1 Escopo do MVP
+- **1 barco pequeno navegável** (jangada/bote) com física de vela+remo+leme e dano de casco simples.
+- **Coleta de recursos flutuantes** com gancho (madeira, pano, barril).
+- **1 ilha pequena explorável** (praia + interior + 1 caverna) com recursos (madeira, pedra, cocos, ervas).
+- **Sobrevivência: fome e sede** (2 medidores) com fontes (pesca, cocos, chuva).
+- **Pesca simples** (vara/rede) → cozinhar no fogão.
+- **Craft básico** (mesa simples + fogão): tábua, bandagem, isca, peixe grelhado, reparo.
+- **Chuva enchendo coletor** (o loop clima→água).
+- **1 pirata simples no mar** (arquétipo Abutre) — 1 encontro de combate naval/abordagem básico.
+- **1 vila pequena** com comércio simples + **1 cartaz de procurado** (aceitar → caçar o pirata → recompensa).
+- **Combate básico** corpo a corpo (faca/sabre) + 1 arma de pólvora (pistola).
+- **1 mergulho raso** (fôlego nu) com oxigênio + coleta subaquática (pérola/coral) + **1 tubarão** (predador).
+- **Sistema de vento simples** (direção + força afetando velocidade).
+- **1 upgrade básico de barco** (jangada → bote de pesca) no estaleiro da vila.
+- **Ciclo dia/noite** e 1 tempestade scriptada.
+
+### 51.2 O que o MVP Prova
+Que o pêndulo tensão/alívio funciona; que construir/melhorar vicia; que o combate e o mergulho são divertidos; que a vila/cartaz dá propósito; que a sobrevivência pressiona sem frustrar. Se o MVP é divertido por 2–3 horas, o jogo completo tem fundação.
+
+### 51.3 Fora do MVP (explicitamente)
+Sem estações, sem regiões avançadas, sem Mar de Sangue, sem tripulação, sem facções complexas, sem chefes grandes, sem semiprocedural extenso, sem história completa. (Detalhe em Seção 56.)
+
+---
+
+## 52. VERSÃO ALPHA
+
+**Objetivo:** amplitude de sistemas e uma fatia grande jogável de ponta a ponta (feia, mas funcional).
+
+### 52.1 Conteúdo
+- **4 regiões:** Mar Inicial, Arquipélago Verde, Costas Medievais, Mar dos Corsários (o "meio-jogo").
+- **Sobrevivência completa:** todos os medidores (incl. temperatura, oxigênio, Tensão básica).
+- **Sistema de barco:** até classe 6 (Navio Médio); construção modular plena; dano localizado.
+- **Craft profundo:** maioria das estações e ramos (metal, comida, munição, velas, alquimia básica).
+- **Combate naval completo:** canhões, balistas, arpões, abordagem, munição especial.
+- **Mergulho médio:** tiers 1–6; primeiras ruínas; Mar Cinzento parcial.
+- **Facções e reputação:** as principais (Vilas, Marinha, Piratas, Guilda) com reações e Heat.
+- **Cartazes e caça-recompensa** funcionais.
+- **Clima e estações:** ciclo completo (4 estações) e todos os estados de clima principais.
+- **Primeiros chefes:** Quebra-Casco, Barba-de-Ferro, A Mãe-Elétrica.
+- **Tripulação:** sistema básico (recrutar, moral, papéis).
+- **Eventos dinâmicos:** o catálogo principal.
+- **História:** Atos I–II jogáveis.
+
+### 52.2 Foco Técnico
+Ferramentas de mundo (geração semiprocedural de ilhas), IA de facções/piratas/criaturas, salvamento/persistência do mundo e do barco, streaming de mundo aberto (performance), pipeline de arte.
+
+### 52.3 Perguntas a Responder
+Os sistemas se combinam bem? A economia fecha? A curva de dificuldade regional funciona? A IA parece inteligente? O barco em escala grande ainda é divertido?
+
+---
+
+## 53. VERSÃO BETA
+
+**Objetivo:** content-complete + balanceamento + polimento. O jogo inteiro está lá; agora fica bom.
+
+### 53.1 Conteúdo
+- **Todas as 10 regiões**, incluindo Abismo Azul, Fenda Negra e **Mar de Sangue**.
+- **História completa** (Atos I–V, todos os finais).
+- **Todos os chefes** (marítimos, piratas, abissais, incl. a entidade final).
+- **Mergulho completo** (tiers 1–10), todas as ruínas talassinas.
+- **Todas as facções** (incl. Culto, Caçadores, Povos Selvagens, Sereias) e o endgame social.
+- **Barco até classe 10** ("A Rubra-Vigília") e o sistema anti-sereia/pressão/abissal.
+- **Missões secundárias** completas (moldes procedurais + âncoras à mão).
+- **Bestiário completo** e sistema de coragem/Tensão pleno.
+
+### 53.2 Foco
+- **Balanceamento:** economia, curva de dificuldade, sobrevivência justa, recompensas, ritmo tensão/alívio.
+- **Polimento sensorial:** VFX de água/clima/Mar de Sangue, áudio adaptativo, animações, feedback.
+- **Estabilidade:** performance em mundo aberto, bugs de física/persistência, memória.
+- **Acessibilidade e localização** entram aqui.
+- **Playtest amplo** (fechado → aberto) para achar frustrações e "muros".
+
+---
+
+## 54. VERSÃO FINAL (LANÇAMENTO)
+
+**Objetivo:** a melhor primeira impressão possível e um jogo estável, acessível e polido.
+
+### 54.1 Checklist de Lançamento
+- Otimização de performance (frame estável em hardware-alvo; mundo aberto sem stutter).
+- QA/bug-fixing intensivo (foco em progressão, salvamento, softlocks).
+- Acessibilidade completa (Seção 37.3).
+- Localização (idiomas principais; PT-BR nativo).
+- Onboarding/tutorial refinado (a curva das primeiras 2 horas é decisiva).
+- Balanceamento final via dados de beta.
+- Áudio/música masterizados; dublagem finalizada.
+- Marketing/demo (a demo = uma versão curada do MVP/vertical slice).
+- Suporte a controle/teclado; salvamento em nuvem; conquistas.
+
+### 54.2 Definição de "Pronto"
+Um jogador novo consegue: sobreviver às primeiras horas sem frustração injusta, entender o loop sozinho, sentir o pêndulo tensão/alívio, chegar ao "só mais cinco minutos", e vislumbrar o vermelho no horizonte como um sonho/pesadelo distante que ele quer alcançar. Um veterano consegue: chegar ao Mar de Sangue, enfrentar a entidade, e alcançar um final que reflita suas escolhas.
+
+---
+
+## 55. DLCs E EXPANSÕES
+
+Ideias de pós-lançamento que estendem os pilares sem trair a identidade.
+
+### 55.1 Expansões Grandes
+- **"As Profundezas Congeladas":** uma nova região polar (para além do Mar Cinzento) com biomas de gelo, criaturas árticas (o Kraken-de-gelo), navegação entre icebergs, e uma civilização soterrada no gelo. Novo tier de sobrevivência ao frio.
+- **"O Arquipélago Esquecido":** ilhas talassinas emersas por um recuo de maré, com dungeons terrestres, lore profunda dos Talassinos, e um segundo caminho de endgame (selar a fenda "pela raiz").
+- **"A Guerra das Bandeiras":** expansão de conflito de facções — o jogador pode fundar/comandar uma frota própria, capturar territórios, e travar uma guerra Marinha × Irmandade × Culto em larga escala.
+
+### 55.2 DLCs Menores / Conteúdo
+- Pacotes de customização (velas, pinturas, figuras de proa, bandeiras).
+- Novas criaturas/chefes-caçada para os Caçadores de Leviatãs.
+- Novos finais/rotas de história.
+- Modo "Capitão Fantasma" (roguelike: uma corrida do zero ao Mar de Sangue com permadeath e recompensas meta).
+- Instrumentos/canções de taverna colecionáveis (mini-metajogo musical).
+
+### 55.3 New Game+
+Recomeçar mantendo conhecimento (receitas/bestiário/mapa) e um item legado do final anterior, com um mundo mais duro e novos segredos (o Mar de Sangue "lembra" de você). Recontextualiza a rejogabilidade.
+
+### 55.4 Modo Cooperativo (ver Seção 60)
+Tratado como grande atualização pós-lançamento.
+
+---
+
+## 56. SISTEMAS FORA DO MVP (escopo protegido)
+
+Explicitamente **adiados** para proteger o foco e o cronograma do MVP. Cortá-los cedo é uma decisão de design, não uma falha.
+
+- **Estações do ano** (só no Alpha+).
+- **Regiões avançadas** (Cinzento, Abismo, Fenda, Mar de Sangue).
+- **Sistema completo de facções/reputação** (MVP tem só reação simples de vila/pirata).
+- **Tripulação e moral** (MVP é solo).
+- **Combate naval avançado** (balistas, munição especial, frotas) — MVP tem canhão básico/abordagem simples.
+- **Mergulho profundo** (tiers 4–10, pressão, ruínas grandes) — MVP tem só fôlego nu raso.
+- **Chefes grandes** (MVP tem no máximo o pirata simples e o tubarão).
+- **Geração semiprocedural extensa** (MVP usa 1 ilha à mão).
+- **História completa/dublagem** (MVP tem só o gancho e o cartaz).
+- **Alquimia avançada, culto, sereias, entidade** (todo o horror de endgame).
+- **Multiplayer** (grande atualização futura).
+- **Economia complexa/rotas comerciais/leilões** (MVP tem compra/venda simples).
+
+**Regra:** qualquer um desses só entra depois que o MVP provar que o núcleo diverte. Escopo é o maior risco de um jogo assim.
+
+---
+## 57. RISCOS TÉCNICOS
+
+Os maiores perigos de engenharia e as mitigações. Um jogo de oceano aberto 3D com física, mundo semiprocedural e horror é ambicioso; conhecer os riscos é metade da batalha.
+
+### 57.1 Física de Oceano + Barco (RISCO ALTO)
+Ondas dinâmicas + flutuabilidade + barco modular deformável + estabilidade/adernar + mergulho é o coração e o maior risco.
+- **Mitigação:** usar simulação de oceano por Gerstner/FFT para visual + um modelo de flutuabilidade simplificado por "pontos de flutuação" no casco (não simular cada tábua fisicamente). Barco modular com física agregada (não corpo mole real). Prototipar cedo (Fase 0). Ter um "modo de mar calmo" de fallback para performance.
+
+### 57.2 Mundo Aberto / Streaming (RISCO ALTO)
+Um oceano gigante com ilhas, vilas povoadas, criaturas e persistência exige streaming e LOD agressivos.
+- **Mitigação:** mundo em tiles com carregamento assíncrono; o oceano é "barato" (a maior parte é água); ilhas/vilas como "ilhas de detalhe" que carregam por proximidade; níveis de detalhe fortes; culling por névoa/curvatura. A névoa e a curvatura do horizonte (temáticas) ajudam a esconder o streaming.
+
+### 57.3 Água Volumétrica + Mergulho (RISCO MÉDIO-ALTO)
+Renderizar acima e abaixo d'água, transição de superfície, luz volumétrica no abismo, e o vermelho do Mar de Sangue.
+- **Mitigação:** shaders de água em camadas (superfície, subaquático, profundidade/fog volumétrico); a escuridão do abismo é aliada (menos a renderizar); o Mar de Sangue é um "modo" de pós-processo e fog.
+
+### 57.4 IA em Escala (RISCO MÉDIO)
+Facções, frotas piratas, criaturas com ecologia, tripulação, tudo reativo.
+- **Mitigação:** IA por níveis de simulação (LOD de IA — entidades distantes simuladas de forma abstrata/estatística, detalhadas só perto); comportamentos por máquina de estados + utility AI; "diretor" de eventos dinâmicos que gerencia densidade.
+
+### 57.5 Persistência / Salvamento (RISCO MÉDIO)
+Salvar o mundo (ilhas modificadas, vilas queimadas, reputação, barco modular, tripulação, inventário em 3 camadas).
+- **Mitigação:** salvar deltas (só o que mudou do estado semente); serialização robusta do barco modular; testes de save/load contínuos desde o Alpha.
+
+### 57.6 Sincronização Multiplayer (RISCO ALTO — se/quando)
+Física de barco compartilhado, mundo persistente, criaturas — netcode difícil.
+- **Mitigação:** projetar o núcleo single-player "multiplayer-aware" desde cedo (autoridade clara, estado determinístico onde possível), mas só implementar co-op depois do lançamento; começar com co-op pequeno (2–4) em um barco, não MMO.
+
+### 57.7 Escopo (RISCO MÁXIMO — o de verdade)
+O maior risco não é técnico, é **ambição**. A lista de features é enorme.
+- **Mitigação:** o MVP e o "fora do MVP" (Seções 51, 56) existem exatamente para isso. Vertical slice primeiro. Cortar sem dó. Um jogo menor e polido > um jogo gigante e quebrado.
+
+### 57.8 Horror que Funciona (RISCO DE DESIGN)
+Medo é difícil de acertar e fácil de estragar (previsível, injusto, ou bobo).
+- **Mitigação:** playtest de Tensão constante; telegrafia justa; horror por som/ausência mais que por "jump scares"; a curva de sedução→medo é sagrada.
+
+---
+
+## 58. SUGESTÃO DE ENGINE
+
+### 58.1 Recomendação Principal: **Unreal Engine 5**
+- **Por quê:** renderização de água/oceano de ponta (o oceano é a estrela), Nanite/Lumen para ilhas e iluminação dramática (vilas ao entardecer, abismo escuro, Mar de Sangue), sistema de física robusto (Chaos), World Partition para mundo aberto/streaming, forte pipeline de arte "realista-estilizado", excelente áudio (MetaSounds para trilha adaptativa e áudio 3D), e Niagara para VFX (chuva, espuma, névoa rubra, bioluminescência).
+- **Trade-off:** mais pesado, curva de aprendizado, custo de performance em hardware modesto (mitigável com escalabilidade).
+
+### 58.2 Alternativa: **Unity 6 (HDRP)**
+- **Por quê:** mais leve e flexível, ótimo para times menores, grande ecossistema de assets (incl. sistemas de oceano prontos como base), bom para prototipagem rápida do Fase 0.
+- **Trade-off:** mais trabalho manual para atingir o mesmo teto visual de água/iluminação; exige mais engenharia própria.
+
+### 58.3 Veredito
+**Unreal 5** para a visão completa (o oceano cinematográfico e o horror de iluminação são vendas-chave). **Unity** é válido se o time for pequeno/indie e priorizar velocidade de iteração e controle. A decisão deve considerar o time real; ambos entregam o jogo. Recomendação: prototipar o Fase 0 rápido (onde o time for mais produtivo) e comprometer-se na transição para o MVP.
+
+### 58.4 Ferramentas de Apoio
+- **Houdini** (geração procedural de ilhas/terreno/props, oceano).
+- **Blender/ZBrush + Substance** (criaturas, barcos, props, materiais artesanais).
+- **Wwise/FMOD** (áudio adaptativo, se não usar MetaSounds).
+- **Perforce/Git-LFS** (versionamento com assets pesados).
+- Ferramentas internas: editor de barco modular, editor de biomas/ilhas, editor de tabelas de recurso/loot, "diretor" de eventos.
+
+---
+
+## 59. ESTRUTURA DE CENAS / PREFABS
+
+Arquitetura de conteúdo modular para produção eficiente. (Termos genéricos; "prefab" = Blueprint/Actor em UE, Prefab em Unity.)
+
+### 59.1 Cenas / Mapas
+- **Cena de Mundo (Oceano):** o mundo aberto persistente, dividido em tiles/World Partition por região. Contém o oceano, o sistema de clima/tempo, o "diretor" de eventos, e os pontos de streaming de ilhas/vilas.
+- **Cenas de Interior (opcional):** interiores grandes (grandes cavernas, ruínas complexas, porões de navios-chefe) como sub-níveis carregados por proximidade/gatilho, para performance e detalhe.
+- **Cena de Menu/Frontend** e **Cena de Boot/Persistência**.
+
+### 59.2 Prefabs-Núcleo
+- **Prefab de Barco (modular):** casco-base por classe + slots de grid; cada **Módulo** (canhão, mesa, baú, mastro, vela, etc.) é um prefab encaixável com dados (peso, função, HP, custo). O barco do jogador é uma composição serializável.
+- **Prefab de Personagem:** Jogador, Tripulante, NPC, Inimigo — compartilham um núcleo (locomoção, sobrevivência, combate, inventário) com dados/comportamentos plugáveis.
+- **Prefab de Criatura:** esqueleto comum (percepção, IA de comportamento, ataque, drop) parametrizado por espécie (do peixinho ao leviatã), via a "ficha de bestiário" (Seção 24.7).
+- **Prefab de Ilha (montável):** um **template de bioma** + slots para pontos de interesse (destroço, caverna, acampamento, ruína, vila), populado por tabelas (recurso/fauna) — base da geração semiprocedural.
+- **Prefab de Vila:** grid/estradas + prefabs de edifícios (taverna, ferreiro, docas, mercado, mural, casas) + prefabs de NPC de ambiente com rotinas.
+- **Prefab de Estação de Craft:** dado + UI + tabela de receitas.
+- **Prefab de Item:** dado (peso, empilhamento, perecível, molhável, qualidade) + malha/ícone; usado no mundo, inventário e comércio.
+- **Prefab de Evento Dinâmico:** gatilho + condições + spawns + resolução (o "diretor" instancia).
+
+### 59.3 Sistemas (Managers / Subsistemas)
+- **Ocean/Weather Manager** (estado do mar, vento, clima, ondas, estações, dia/noite).
+- **World/Region Streamer** (carga de tiles, LOD, persistência de deltas).
+- **Faction/Reputation System** (medidores, Heat, reações).
+- **Event Director** (densidade e disparo de eventos dinâmicos por região/regras).
+- **Survival System** (medidores do jogador/tripulação).
+- **Crew/Morale System.**
+- **Save System** (deltas + serialização do barco/mundo/estado).
+- **Tension/Horror System** (medidor + efeitos AV + comportamento de criatura).
+- **Economy System** (preços regionais, oferta/procura, sinks).
+- **Audio Director** (mixagem adaptativa por região/clima/Tensão/combate).
+
+### 59.4 Filosofia de Dados
+**Data-driven ao máximo:** itens, receitas, criaturas, ilhas, loot, preços, eventos definidos em **tabelas/data assets** editáveis por designers sem código. Isso acelera balanceamento (crítico na Beta) e conteúdo. Herança/composição sobre duplicação.
+
+### 59.5 Convenção de Organização
+Pastas por domínio (Ocean, Ship, Creatures, Islands, Villages, Items, Factions, UI, Audio, VFX, Story), nomeação consistente (prefixos por tipo), e uma "biblioteca de blocos" reutilizáveis (props de vila, rochas, corais, destroços) para montar mundo rápido e coeso.
+
+---
+
+## 60. MULTIPLAYER OPCIONAL
+
+Tratado como **grande atualização pós-lançamento**, não requisito de MVP (Seção 57.6). A fantasia cooperativa de tripular um navio junto é poderosa e casa com o jogo — mas o single-player vem primeiro.
+
+### 60.1 Visão: Co-op de Tripulação (2–4 jogadores)
+Vários jogadores compartilham **um barco** (o barco de um deles é o "host"/base) ou uma pequena frota. A fantasia: um no leme, um nos canhões, um reparando o casco, um mergulhando — a mesma divisão de postos que a tripulação de IA, mas com amigos. Abordagens, tempestades e o Mar de Sangue viram experiências sociais inesquecíveis.
+
+### 60.2 Divisão de Papéis (o cerne do co-op)
+Cada jogador pode assumir postos dinamicamente: **Capitão/Leme**, **Artilharia**, **Reparos/Baldeação**, **Velas/Manobra**, **Mergulho/Exploração**, **Vigia (luneta)**. Sob combate ou tempestade, a coordenação vira gameplay puro (gritar "rombo a bombordo!", "recarrega o canhão dois!"). Substitui/coexiste com a tripulação de IA (postos vazios são ocupados por IA).
+
+### 60.3 Modos
+- **Co-op de Campanha:** jogar a história/mundo juntos (progresso compartilhado no barco-base).
+- **Co-op Livre / Sandbox:** explorar/sobreviver sem foco narrativo.
+- **Frota Cooperativa:** cada jogador tem seu barco, navegando juntos (mais difícil tecnicamente).
+- **(Futuro/experimental) PvPvE leve:** encontros entre grupos de jogadores no Mar dos Corsários, com opção de pirataria consentida — cuidadoso para não trair o tom.
+
+### 60.4 Desafios e Decisões de Design
+- **Netcode de física de barco compartilhado** (autoridade do host no barco; interpolação; ver Seção 57.6).
+- **Persistência compartilhada** (de quem é o progresso? — modelo "barco-base do host" ou progresso vinculado à sessão/grupo).
+- **Escala do horror em grupo** (o medo dilui em companhia — o Mar de Sangue precisa de ajustes: isolar jogadores, canto que afeta individualmente, eventos que separam o grupo).
+- **Balanceamento** (mais mãos = mais poder; escalar dificuldade/inimigos com o tamanho do grupo).
+- **Drop-in/drop-out** e amigos entrando/saindo sem quebrar a persistência.
+
+### 60.5 Por que vale a pena (mas depois)
+O co-op multiplica a rejogabilidade e o boca-a-boca (clips de tempestades e leviatãs com amigos vendem o jogo). Mas exige uma base single-player sólida e "multiplayer-aware" (Seção 57.6). Fazer certo depois > fazer mal no lançamento.
+
+---
 <!--APPEND-->
