@@ -1059,4 +1059,460 @@ Metal abissal puro, sangue abissal concentrado, escamas de sereia lendárias, re
 Reúne **todos** os sistemas: sobrevivência no limite, o melhor barco, mergulho supremo, combate naval contra colossos, gestão de tripulação sob pânico, e o medidor de Tensão no máximo. É a graduação. Vencer o Mar de Sangue é dominar *Maré Rubra*.
 
 ---
+## 26. PROGRESSÃO DO JOGADOR
+
+Progressão em **camadas diegéticas**, não níveis abstratos. O jogador cresce em quatro trilhas paralelas que se entrelaçam.
+
+### 26.1 As Quatro Trilhas
+1. **Capacidade Física (Skills implícitas):** melhoram pelo uso — pulmão (mergulho mais longo), pernas de mar (menos enjoo), pontaria, força (carregar mais), constituição (resistir a frio/doença). Sem grind artificial: quanto mais você mergulha, melhor mergulha.
+2. **Conhecimento (Receitas/Mapas/Bestiário):** o que você sabe fazer, para onde sabe ir, o que conhece do inimigo. Expande por descoberta, compra, sucata, tripulação, lore.
+3. **Equipamento (Barco + Itens):** o poder tangível — casco, armas, trajes de mergulho, ferramentas. A trilha mais visível.
+4. **Reputação/Influência:** quem te ajuda, quem te teme, que portas se abrem. Poder social.
+
+### 26.2 As Camadas de Jornada (macroprogressão)
+Sobrevivência básica → Craft básico → Exploração de ilhas → Barco melhor → Comércio → Combate contra piratas → Reputação → Mergulho → Exploração de ruínas → Enfrentar criaturas grandes → Escolha de facções → Mar profundo → Abismo → **Mar de Sangue** → Final múltiplo.
+
+### 26.3 Gates de Progressão (o que trava/destrava regiões)
+Cada região profunda exige uma chave de progressão real, não um "nível":
+- Mar Cinzento: casco reforçado + roupa térmica.
+- Abismo Azul: equipamento de pressão + lanterna abissal.
+- Fenda Negra: armadura abissal + nervos (Tensão gerenciável).
+- Mar de Sangue: o checklist completo da Seção 25.3.
+Isso garante que **chegar** a um lugar já é uma conquista de preparo.
+
+### 26.4 Ritmo e Curva
+- **Início lento e íntimo** (horas de sobrevivência humilde).
+- **Meio expansivo** (o mundo se abre; muitas escolhas; comércio e combate).
+- **Fim vertical e sombrio** (foco em profundidade e horror).
+- A progressão evita "muro de grind": sempre há um próximo objetivo concreto e alcançável, e a exploração recompensa mais que a repetição.
+
+---
+
+## 27. PROGRESSÃO DO BARCO (as 10 classes em detalhe)
+
+Cada classe desbloqueia espaço, estabilidade, velocidade, resistência, módulos e armamento. A subida de classe acontece em **estaleiros** com recursos + esquema + ouro, ou por captura/reforma de barcos maiores.
+
+**1. Jangada Reforçada.** Tábuas amarradas, casco fraco, mínimo espaço, remo, vela improvisada rasgada, um gancho, risco alto de virar. Suporta 1 estação simples/fogueira. *Fantasia: sobreviver.*
+
+**2. Bote de Pesca.** Primeiro casco de verdade; mais estável; espaço para 2–3 módulos (mesa simples, barril, baú); rede e armadilha de caranguejo; vela pequena real. *Fantasia: prover.*
+
+**3. Veleiro Leve.** Velocidade e alcance; mastro decente; mais carga; primeiro leme de verdade; suporta forja/forno pequenos. *Fantasia: viajar.*
+
+**4. Escuna Pequena.** Equilíbrio; **primeira cabine** (abrigo, salvar, dormir); mais módulos; melhor estabilidade em ondas médias; suporte para 1 canhão giratório. *Fantasia: ter um lar.*
+
+**5. Chalupa Armada.** **Primeiro canhão leve**; amuradas (proteção contra abordagem); depósito maior; bancada de munição. *Fantasia: revidar.*
+
+**6. Navio Médio — "Coração de Carvalho".** Casa flutuante completa: cabine de capitão, depósito, várias estações (forja, fogão, defumador, tear), tanque de água, dois canhões, mesa de mapas, tripulação de até ~4. *Fantasia: capitanear.*
+
+**7. Caravela de Exploração.** Feita para longas viagens e mergulho: grande autonomia, estação/sino de mergulho, guindaste, lanterna abissal, ótima navegação, casco reforçado (Mar Cinzento). *Fantasia: descobrir.*
+
+**8. Galeão de Guerra Improvisado.** Poder de fogo: múltiplos canhões por bordada, balistas, blindagem lateral, muita tripulação, moral e comando avançados. *Fantasia: dominar.*
+
+**9. Nau Abissal Reforçada.** Casco de metal abissal parcial, equipamento de pressão de bordo, sobrevive ao Abismo e à Fenda Negra; sino de ruptura; arpões pesados. *Fantasia: desafiar o fundo.*
+
+**10. "A Rubra-Vigília".** A embarcação-fortaleza do endgame: casco pleno de metal abissal, velas tratadas, revestimento e lanternas anti-sereia, bússola rubra, canhões abissais, tripulação de elite. Feita para o Mar de Sangue. *Fantasia: encarar deuses.*
+
+### 27.1 Personalização Além da Classe
+Dentro de cada classe, o jogador escolhe **layout, cor/pintura, figura de proa, bandeira, tipo de vela, e ênfase** (canhoneira vs. carga vs. furtiva vs. mergulho). Dois jogadores na mesma classe têm barcos diferentes.
+
+---
+
+## 28. PROGRESSÃO DE EQUIPAMENTOS
+
+A escada de gear pessoal, paralela à do barco.
+
+### 28.1 Ferramentas
+Faca enferrujada → faca de aço → multiferramenta; machado/picareta toscos → de ferro → de aço → **abissais** (colhem recursos raros mais rápido, resistem à corrosão). Melhor ferramenta = coleta mais rápida, acesso a nós de recurso de tier maior.
+
+### 28.2 Armas
+Ver Seção 19: da faca enferrujada e do arpão de mão às armas abissais e à pistola de rotação, com modificadores e qualidade.
+
+### 28.3 Trajes / Roupas
+- **Trapos** (início) → **roupa de marinheiro** (equilíbrio) → **roupa térmica** (frio) → **roupa leve** (calor) → **roupa impermeável** (chuva/umidade) → trajes de mergulho (Seção 22) → **Traje Rubro** (endgame: térmico, pressurizado, anti-medo).
+- Roupas têm slots (torso, pernas, cabeça, mãos, pés) e trade-offs (calor vs. mobilidade vs. proteção).
+
+### 28.4 Equipamento de Mergulho
+A escada de 10 tiers da Seção 22.1, dos pesos e máscara à armadura abissal e lanterna abissal.
+
+### 28.5 Utilitários e Acessórios
+Bússola → bússola rubra; luneta → luneta de longo alcance; cantil → cantil reforçado → destilador de bolso; lanterna → lanterna abissal; amuletos anti-medo; frasco de pólvora seca; kit de reparo → kit avançado.
+
+### 28.6 Filosofia de Gear
+Cada peça resolve um problema de sobrevivência/exploração específico. A progressão é sentida como **"agora eu posso ir mais fundo/mais longe/mais frio"**, não como números maiores por números maiores.
+
+---
+## 29. MISSÕES PRINCIPAIS (a espinha dorsal)
+
+A campanha principal é o fio que puxa o jogador do Mar Inicial ao Mar de Sangue, sempre opcional em ritmo (mundo aberto), mas emocionalmente irresistível. Estruturada em **Atos**.
+
+### Ato I — *O Náufrago* (Mar Inicial / Arquipélago Verde)
+- **P1. Restos de uma Vida:** sobreviver aos primeiros dias; consertar a jangada; alcançar a primeira ilha. Tutorial diegético.
+- **P2. O Mapa Rasgado:** decifrar parte do mapa inicial; descobrir que ele pertenceu a um explorador que "foi longe demais". Leva a Porto Maré-Mansa.
+- **P3. O Cartógrafo:** conhecer **Alaric, o Velho Cartógrafo**, que reconhece o mapa e planta a semente do mistério (a mancha vermelha, a palavra "Não").
+
+### Ato II — *A Costa e a Lei* (Costas Medievais / Rota da Marinha)
+- **P4. Primeiro Nome:** ganhar reputação (missão de escolha: caçar um pirata para a Marinha OU ajudar um contrabandista) — define o tom inicial da fama.
+- **P5. A Ferreira:** conhecer **Brünn, a Ferreira de Caldeira Negra**; desbloquear metal e o caminho do casco reforçado.
+- **P6. Desaparecidos:** investigar uma vila que sumiu no Mar Cinzento (**Sussurros**); primeiro contato com o horror e com o Culto.
+
+### Ato III — *As Correntes Profundas* (Mar Cinzento / Abismo Azul)
+- **P7. O Caçador de Leviatãs:** conhecer **Kael, o Arpoador**; aprender a mergulhar fundo e a caçar grande; ganhar equipamento de pressão.
+- **P8. A Cidade Afogada:** explorar as ruínas submarinas (**O Altar Afogado**); descobrir a civilização antiga e a origem da Maré Rubra.
+- **P9. A Conspiração:** confrontar a **Capitã Vale, da Marinha**, e descobrir o encobrimento oficial do Mar de Sangue. Escolha de lealdade.
+
+### Ato IV — *A Voz Vermelha* (Fenda Negra / limiar do Mar de Sangue)
+- **P10. O Canto:** primeiro encontro pleno com **a Sereia de Véu Negro**, que começa a manipular o jogador (oferece verdade e mentira).
+- **P11. O Culto:** infiltrar/enfrentar o **Culto da Maré Rubra** e **Corvina/o Profeta**; obter (ou roubar) o **Mapa de Sangue** e a **Bússola Rubra**.
+- **P12. A Vigília:** o grande preparo — construir "A Rubra-Vigília", reunir tripulação de elite, o checklist do Mar de Sangue. Um ato inteiro sobre preparação (que é o clímax do sistema de craft/barco).
+
+### Ato V — *A Fenda que Sangra* (Mar de Sangue)
+- **P13. A Travessia Rubra:** sobreviver às zonas do Mar de Sangue.
+- **P14. A Coisa que Sangra o Mar:** o confronto final com a entidade antiga.
+- **P15. Maré:** o desfecho — um dos múltiplos finais (Seção 33.6), definido por reputação, escolhas e alianças acumuladas.
+
+### 29.1 Design de Missão Principal
+Cada missão principal ensina/culmina um sistema (P1 sobrevivência, P7 mergulho, P12 barco/craft), apresenta um NPC-chave, avança a lore, e termina numa escolha que ecoa. Nunca é um corredor: usa o mundo aberto como palco.
+
+---
+
+## 30. MISSÕES SECUNDÁRIAS (a carne do mundo)
+
+Tipos de contrato, do mural, de NPCs e da taverna. Muitas são **procedurais com molde** (alvos/locais variam) para conteúdo infinito; outras são **feitas à mão** (com lore e NPCs recorrentes).
+
+### 30.1 Catálogo de Tipos
+- **Entrega de Carga:** levar X de A a B; risco de clima/piratas/deterioração (comida perecível!).
+- **Caçar Pirata:** do cartaz de procurado (Seção 13.2).
+- **Escolta de Mercador:** proteger um comboio da Guilda contra emboscadas.
+- **Resgate de Náufrago:** salvar um sobrevivente à deriva (pode virar tripulante — ou ser armadilha pirata).
+- **Ilha Perdida:** seguir um mapa/boato até uma ilha não catalogada (recompensa de exploração).
+- **Explorar Naufrágio:** mergulhar num destroço específico por um item/lore.
+- **Caçar Criatura Marinha:** para os Caçadores de Leviatãs (troféu, material, glória).
+- **Vila Desaparecida:** investigar sumiços (liga ao horror/Culto).
+- **Recuperar Relíquia:** de ruína/covil/fundo do mar.
+- **Mapear Região:** preencher o mapa de uma área (para o Cartógrafo/Guilda).
+- **Defender Vila:** repelir um ataque pirata (evento de combate naval + terrestre).
+- **Fugir de Frota Pirata:** sobreviver a um bloqueio/perseguição.
+- **Roubar Documento:** furtar prova (contra Marinha/Culto/rival) — furtividade + reputação.
+- **Escolha de Lado:** ajudar a Marinha OU os piratas num conflito (afeta reputação forte).
+- **Investigar o Mar de Sangue:** cadeia de missões-boato que prepara o endgame.
+- **Contrabando:** correr carga ilegal por rotas escuras, evitando inspeção.
+- **Domar/Capturar animal raro:** para Povos das Ilhas ou como companheiro.
+- **Serviços de Vila:** pescar X para a taverna, trazer madeira para o estaleiro, curar um doente (fetch com sabor local).
+
+### 30.2 Missões-Âncora Nomeadas (feitas à mão, com NPCs)
+- **"O Último Barril de Brünn":** entregar aço para a ferreira antes que piratas cheguem à Caldeira Negra.
+- **"A Dívida de Jonas":** o ladrão de barcos pede ajuda — confiar nele é uma aposta.
+- **"O Rum do Capitão Morto":** caçar um tesouro guiado por um mapa numa garrafa; termina num naufrágio assombrado.
+- **"A Canção Errada":** rastrear um imitador-de-som que atrai barcos para as rochas.
+- **"Os Olhos de Kael":** ajudar o caçador de leviatãs a vingar-se de **O Roedor-de-Casco**.
+
+### 30.3 Estrutura e Recompensa
+Recompensas variam por tipo: ouro, recursos raros, esquemas, reputação, itens únicos, lore, tripulação, e pistas para conteúdo maior. Missões respeitam o mundo aberto (podem ser feitas fora de ordem) e reagem à reputação (um criminoso não recebe missões da Marinha).
+
+---
+
+## 31. EVENTOS DINÂMICOS
+
+O oceano vivo: encontros emergentes que aparecem enquanto o jogador navega, criando histórias espontâneas. Disparados por região, clima, hora, reputação e sorte.
+
+### 31.1 Catálogo de Eventos
+- **Piratas atacando um mercador:** intervir (salvar → +reputação/recompensa; pilhar os dois; ignorar).
+- **Marinha perseguindo piratas:** ajudar a lei, ajudar o fugitivo, ou observar.
+- **Tempestade no horizonte:** parede escura crescendo; fugir, preparar ou encarar.
+- **Náufrago pedindo ajuda:** resgate genuíno ou armadilha (Lobo em Pele de Cordeiro).
+- **Baleia passando ao lado:** momento de assombro (belo, pacífico) — ou oportunidade de caça arriscada.
+- **Criatura gigante sob o barco:** uma sombra colossal desliza abaixo; não ataca, mas gela o sangue (telegrafa o abismo).
+- **Ilha surgindo na neblina:** descoberta súbita; oportunidade e perigo.
+- **Novo cartaz numa vila:** o mundo político se atualiza.
+- **Surto de doença numa ilha:** missão de socorro/quarentena, risco de infecção.
+- **Ritual do Culto:** flagrar cultistas num altar (interromper, espiar, juntar-se).
+- **Tesouro flutuante:** um baú boiando — pode ser sorte ou isca de pirata/criatura.
+- **Canto de sereia em noite de neblina:** o horror emergente; resistir e fugir.
+- **Frota pirata bloqueando a rota:** decisão de fuga/negociação/batalha.
+- **Cardume gigante + festival de predadores:** ecossistema em ação; pesca farta e perigo.
+- **Destroço fresco fumegando:** algo acabou de afundar aqui... o quê? (tensão + espólio + possível predador ainda presente).
+- **Mercador raro (a "Nau das Maravilhas"):** um navio de itens exóticos que aparece raramente.
+- **Correnteza de bioluminescência:** evento noturno belíssimo, com recurso (água-viva-lanterna) e leve perigo.
+- **Aurora / céu raro:** evento estético que sinaliza mudança de estação/sorte.
+
+### 31.2 Design de Eventos
+Eventos têm **telegrafia** (você vê/ouve antes), **agência** (múltiplas respostas), e **consequência** (reputação, espólio, história). A densidade cresce em regiões perigosas. Um bom evento vira anedota: "uma vez, em plena tempestade, uma frota pirata me cercou e uma baleia afundou o navio deles."
+
+---
+
+## 32. NPCs IMPORTANTES
+
+Personagens com nome, voz e arco. Recorrentes, memoráveis, e ligados aos sistemas e à história.
+
+### 32.1 Aliados e Mentores
+- **Alaric, o Velho Cartógrafo:** guardião do mistério do mapa. Sábio, cansado, assombrado por ter perdido alguém no Mar de Sangue. Ensina navegação/cartografia; dá as missões-chave de lore. Voz da consciência e do aviso.
+- **Brünn, a Ferreira de Caldeira Negra:** rude, brilhante, leal. Desbloqueia metal e cascos reforçados. Arco: reconstruir sua forja destruída por piratas; potencial romance/amizade profunda.
+- **Kael, o Arpoador (Caçador de Leviatãs):** intenso, obcecado por vingança contra o Roedor-de-Casco. Ensina mergulho profundo e caça grande. Arco: cura ou consumo pela obsessão (o jogador influencia).
+- **Capitã Vale, da Marinha:** honrada, presa entre o dever e a verdade. A face humana da lei. Arco: expor a conspiração da Marinha; aliada ou obstáculo conforme escolhas.
+
+### 32.2 Ambíguos e Antagonistas
+- **Mira das Marés, a Capitã Pirata:** carismática, temida, com um código próprio. Afunda navios da Marinha. Pode ser inimiga, aliada ou o caminho pirata do jogador. Uma das personagens mais amadas por design (a "vilã com quem você torce").
+- **Corvina / O Profeta da Maré Rubra:** líder cultista, sedutor ideológico. Não é um bruto — é convincente, quase razoável, o que o torna assustador. Oferece o Mapa de Sangue por um preço.
+- **A Sereia de Véu Negro:** o horror inteligente encarnado. Fala com o jogador (voz na tempestade, visões), oferece verdades venenosas, tenta usar o jogador contra as outras facções. O relacionamento com ela é um jogo psicológico que percorre o Ato IV–V.
+- **Almirante Renegado Halsen:** ex-Marinha caído, chefe pirata de alto nível, prova viva de que a lei corrompe. Antagonista de combate.
+- **Jonas Sem-Bandeira:** ladrão de barcos trapaceiro e cômico; alívio e teste de confiança recorrente.
+
+### 32.3 A Sobrevivente
+- **Nerin, a Sobrevivente do Mar de Sangue:** encontrada quebrada numa ilha; a única que voltou de lá antes de você. Meio lúcida, meio profética. Dá pistas cruciais e finais de arrepiar. Espelho do destino possível do jogador.
+
+### 32.4 O Rival
+- **Corsário Dax, o Rival:** outro capitão ambicioso que também melhora seu navio e persegue o Mar de Sangue. Reaparece em pontos-chave, sempre um passo à frente ou atrás; rivalidade que pode virar respeito, aliança ou duelo final. Personaliza a competição do endgame.
+
+### 32.5 Elenco de Apoio
+Um mercador covarde recorrente (**Pip**), um sacerdote do mar honesto que teme a maré (**Padre Osric**), taverneiros, mestres de estaleiro, e tripulantes com histórias (Seção sobre tripulação em 32.6 → ver também sistema em Seção 60/geral).
+
+### 32.6 Tripulação (sistema de personagens jogáveis-companheiros)
+Recrutáveis em tavernas, resgates e missões. Papéis: **Marinheiro** (manobra), **Cozinheiro** (comida/moral), **Ferreiro** (reparos/craft de metal), **Médico** (cura/doença), **Artilheiro** (canhões), **Cartógrafo** (navegação/previsão), **Mergulhador** (ajuda subaquática), **Caçador** (caça/combate), **Ex-Pirata** (combate/mercado negro), **Sacerdote do Mar** (moral/anti-medo). Cada tripulante tem **moral, medo, fome, sede, habilidade, lealdade e uma história pessoal**, reage ao Mar de Sangue, e **pode abandonar/amotinar** se o capitão for cruel ou imprudente. Cuidar da tripulação é um sistema de sobrevivência social.
+
+---
+## 33. HISTÓRIA PRINCIPAL
+
+### 33.1 Premissa
+O jogador é um náufrago sem memória clara, resgatado do mar por um pescador ou acordado à deriva numa jangada, com um único pertence estranho: um mapa rasgado que termina numa mancha vermelha e na palavra "Não". A história começa como sobrevivência simples e se revela, camada por camada, como a investigação de uma verdade que o mundo inteiro tenta esconder: **o oceano está mudando, e algo antigo está acordando no fundo.**
+
+### 33.2 O Gancho
+Conforme o jogador prospera, sinais se acumulam: criaturas migrando das profundezas para águas rasas; vilas relatando sonhos com uma "maré vermelha"; frotas da Marinha somem sem explicação; piratas e cultistas caçam as mesmas relíquias antigas; e um mapa idêntico ao dele aparece na mão de um morto num naufrágio — o explorador anterior que "foi longe demais". O jogador percebe: ele não é o primeiro. E os que vieram antes não voltaram inteiros.
+
+### 33.3 A Revelação Central (a lore que amarra tudo)
+Há eras, existiu uma civilização marítima avançada — **os Talassinos** — que aprendeu a "ouvir" o oceano e descobriu, no ponto mais fundo, uma entidade adormecida: **A Coisa que Sangra o Mar** (nome-título; os cultistas a chamam de *A Mãe Vermelha*, a Marinha a chama de *O Incidente*, os Talassinos a chamavam de *O Coração Afogado*). Tentando controlar seu poder, os Talassinos abriram uma fenda — e o mar sangrou. Sua civilização afundou, virando as ruínas que o jogador explora. A fenda foi selada às pressas por um artefato/ritual, mas o selo enfraquece. O Mar de Sangue é o vazamento. O Culto quer abrir a fenda de vez ("renovar o mundo"); a Marinha quer enterrar a verdade; os Caçadores querem matar a entidade; as sereias são servas/frutos da maré; e o mapa do jogador é o caminho até a fenda.
+
+### 33.4 A Jornada Emocional
+De **frágil** (sobreviver) a **poderoso** (dominar o mar) a **assombrado** (entender o que há no fundo) a **decidido** (o que fazer com esse conhecimento). A escalada geográfica espelha a psicológica: quanto mais fundo o jogador vai, mais perto da verdade e mais longe da segurança.
+
+### 33.5 Temas
+- **Ganância vs. Preparo:** o mar pune a pressa e recompensa a paciência.
+- **A verdade tem um preço:** saber o que há no fundo custa a paz.
+- **O que fazemos com o poder:** aliar-se à maré, combatê-la, ou selá-la.
+- **O oceano como espelho:** o jogador escreve quem é através de como trata o mundo.
+
+### 33.6 Os Múltiplos Finais (desfechos)
+Determinados por reputação, alianças e escolhas-chave acumuladas:
+1. **O Mercador que Fugiu:** desistir do Mar de Sangue, vender tudo e viver rico e seguro numa vila — sabendo o que ignora. Final agridoce.
+2. **A Lenda Pirata:** tornar-se o pirata mais temido dos mares, rei sem coroa da Irmandade. Final de glória fora da lei.
+3. **O Almirante:** aliar-se à Marinha, expor ou enterrar a conspiração, e comandar a frota que patrulha a fronteira do vermelho. Final de ordem.
+4. **A Cruzada:** destruir o Culto da Maré Rubra, impedir a abertura da fenda pela força. Final heroico.
+5. **O Matador de Deuses:** entrar no Mar de Sangue e **matar** a entidade antiga (o ápice do desafio). Final épico — mas a lore sugere que matar não é selar...
+6. **O Pacto com o Abismo:** aliar-se à entidade/às sereias, ganhar poder terrível, tornar-se algo a mais e a menos que humano. Final sombrio.
+7. **O Salvador das Marés:** usar o conhecimento antigo para **selar a fenda** e salvar as vilas da maré crescente. Final de sacrifício e esperança.
+8. **Devorado:** falhar/escolher entrar despreparado até o fim; ser consumido — e virar a próxima lenda de taverna, o próximo cartaz, o próximo mapa rasgado na mão de um novo náufrago (fecha o ciclo).
+9. **A Verdade Viva:** descobrir e aceitar que **o oceano inteiro é um único ser vivo** e a entidade é seu coração; um final de revelação cósmica que recontextualiza todo o jogo.
+10. **A Vigília Eterna:** não selar nem destruir, mas assumir o posto de guardião da fenda — o novo "Não" no mapa de outro, para sempre à espreita na borda do vermelho.
+
+### 33.7 Estrutura Não-Linear
+A história respeita o mundo aberto: os Atos são gates de conteúdo, não trilhos. O jogador pode passar dezenas de horas comerciando e pirateando antes de tocar a trama principal. Mas os sinais do Mar de Sangue permeiam tudo, puxando gentilmente para o abismo.
+
+---
+
+## 34. LORE DO MUNDO
+
+### 34.1 O Mundo: *O Cinturão de Maré*
+O jogo se passa no **Cinturão de Maré**, um vasto oceano pontilhado de arquipélagos, sem "continente" conhecido — a lore sugere que a terra firme é mito ou foi engolida. As pessoas nascem, vivem e morrem sobre a água e as ilhas. O mar é a única pátria.
+
+### 34.2 Cronologia (Eras)
+- **A Era Afogada (mito):** os Talassinos e sua civilização de "ouvintes do mar"; a descoberta do Coração Afogado; a fenda; o afundamento. Deixou ruínas, relíquias e o Mar de Sangue.
+- **A Era do Silêncio:** séculos após a queda; o mar "esqueceu"; humanos comuns repovoam as ilhas em vilas simples. Nascem lendas do vermelho.
+- **A Era das Velas (presente):** florescimento da navegação, da pirataria, da Marinha da Coroa Salgada e da Guilda. O selo enfraquece; o Mar de Sangue cresce; o Culto ressurge. O jogo acontece na virada — quando o mito volta a ser real.
+
+### 34.3 Povos e Culturas
+- **Povos das Ilhas Livres:** pescadores, artesãos, gente do mar comum; religião do "Mar Provedor" (Templo do Mar).
+- **A Coroa Salgada:** a autoridade que unificou rotas sob a Marinha; ordem, lei, e segredos.
+- **A Irmandade da Âncora Partida:** a contracultura pirata, com seus próprios códigos e lendas.
+- **Os Povos Selvagens:** descendentes isolados, alguns com sangue/memória talassina, guardiões de saberes antigos sobre as criaturas.
+- **O Culto da Maré Rubra:** herdeiros distorcidos do conhecimento talassino, que adoram o que deveria ser temido.
+
+### 34.4 Religião e Mito
+Dois polos espirituais: o **Mar Provedor** (fé benigna das vilas — o mar dá peixe, chuva, caminho) e a **Mãe Vermelha** (o culto do horror — o mar toma, renova, devora). A lore joga com a ambiguidade: e se forem o mesmo deus, com duas faces? O Padre Osric prega o primeiro e teme o segundo.
+
+### 34.5 As Ruínas Talassinas
+Cidades submersas de pedra pálida e vidro marinho, com escrita espiral (a "língua das correntes"), estátuas de figuras meio-humanas meio-marinhas, e mecanismos movidos a maré. Contêm a história (decifrável via Cartógrafo/relíquias), esquemas do ápice (metal abissal, anti-sereia), e as pistas para a fenda. Explorá-las é arqueologia subaquática — o coração do lore ambiental.
+
+### 34.6 As Sereias na Lore
+Não são mulheres-peixe românticas. A lore sugere que são **almas/formas geradas pela maré** — talvez talassinos transformados, talvez "anticorpos" do oceano-vivo, talvez filhas da Mãe Vermelha. Inteligentes, antigas, manipuladoras. O canto é a "voz do mar" tentando atrair de volta o que é seu. A Sereia de Véu Negro pode ser a mais velha — ou a primeira talassina que ouviu o Coração e nunca mais parou de ouvir.
+
+### 34.7 O Mapa Rasgado (o macguffin pessoal)
+O mapa do jogador é um fragmento de uma carta talassina completa, passada de explorador em explorador — cada um foi um pouco mais longe e um pouco menos são. A palavra "Não" é a última anotação de quem chegou à fenda e recuou (ou não). Reunir os fragmentos (mergulho, ruínas, NPCs, Culto) compõe o **Mapa de Sangue** e revela a verdade completa. O mapa é, ele mesmo, a história do jogo em objeto.
+
+### 34.8 Detalhes de Mundo (textura)
+Constelações com nomes (a **Âncora**, a **Sereia**, o **Olho** — usadas para navegar), moeda (as **coroas salgadas**, cunhadas com sal prensado e metal), gírias de marinheiro, canções de taverna que escondem lore, superstições (não assobiar em tempestade, jogar sal ao cruzar águas fundas, nunca responder a uma voz na neblina). Esses detalhes fazem o Cinturão de Maré sentir-se real e habitado.
+
+---
+## 35. ECONOMIA
+
+### 35.1 Moeda e Troca
+- **Coroas Salgadas** (moeda principal). Também **escambo** direto (comum em vilas pobres e ilhas selvagens).
+- **Preços variáveis por região:** oferta e procura reais. Peixe é barato numa vila pesqueira, caro numa ilha vulcânica; madeira vale ouro numa ilha de pedra. O jogador-mercador lucra movendo bens entre regiões.
+
+### 35.2 Fontes de Renda
+Venda de peixe, carne, couro, minérios, pérolas, coral, relíquias; recompensas de cartazes; contratos (entrega, escolta, caça); pilhagem pirata; venda de mapas e esquemas; leilões raros de itens exóticos.
+
+### 35.3 Comércio Ilegal
+- **Contrabando:** bens proibidos (sangue abissal, relíquias roubadas, certas armas, "carga viva") rendem muito mais, mas atraem a Marinha (inspeção, confisco, cartaz).
+- **Mercado Negro:** em covis piratas e becos, compra/venda sem perguntas, esquemas ilegais, informação.
+
+### 35.4 Custos e Sumidouros de Ouro (sinks)
+Reparos e upgrades de barco (estaleiro), munição e pólvora, comida/água em viagem, salários e comida da tripulação, subornos (baixar Heat), **taxas da Marinha** (portos legais cobram atracação/imposto), compra de mapas/esquemas/relíquias/peças. A economia mantém o ouro sempre útil (nunca "dinheiro parado inútil").
+
+### 35.5 Sistemas Especiais
+- **Leilões Raros:** eventos em grandes portos com itens únicos (relíquias, esquemas do ápice, animais raros) disputados com NPCs/rivais.
+- **Rotas Comerciais:** o jogador pode estabelecer rotas lucrativas (comprar barato/vender caro) — mini-metajogo de mercador, com risco de pirataria.
+- **Inflação de Fama:** alta reputação melhora preços (aliado) ou os piora (procurado é roubado/sobretaxado).
+
+### 35.6 Balanceamento
+Ganho de ouro escalonado por região (endgame paga mais), sinks crescentes (barcos grandes são caríssimos de manter), e recompensas não-monetárias (esquemas, reputação, lore) para que nem tudo seja "mais ouro". O objetivo: o jogador sempre sente que o ouro importa, sem virar simulador de planilha.
+
+---
+
+## 36. INVENTÁRIO
+
+### 36.1 Três Camadas de Armazenamento
+1. **Pessoal (mochila/bolsas):** o que o jogador carrega no corpo. **Peso e volume limitados** (afeta stamina/mobilidade se sobrecarregado). Slots por bolsas equipáveis (upgradáveis).
+2. **Baús/Barris do Barco:** armazenamento fixo a bordo; organizável, categorizável; acessível quando no convés.
+3. **Carga do Navio (porão):** grande volume para comércio/recursos brutos; **pesa no barco** (afeta velocidade/estabilidade) e é **pilhável** por piratas (risco).
+
+### 36.2 Regras de Item
+- **Peso e volume** reais; itens empilham por tipo com limites.
+- **Perecibilidade:** comida estraga (acelera no calor); conservas/defumados duram; iscas secam.
+- **Molhabilidade:** pólvora e alguns itens sofrem se molhados.
+- **Qualidade e durabilidade** (ferramentas/armas).
+- **Itens de missão/relíquias:** slot protegido (não some em pilhagem/morte no modo padrão).
+
+### 36.3 Gestão como Gameplay
+Decidir o que levar num mergulho (leve = mais ar/mobilidade), o que estocar para uma travessia longa, o que deixar em terra, e como equilibrar carga comercial vs. segurança. O inventário é um sistema de decisões, não só uma lista.
+
+### 36.4 Perda e Recuperação
+Ao afundar/morrer (modo padrão): perde parte da carga solta (que boia e pode ser recuperada no destroço), mantém itens de missão e o essencial equipado. Modos mais difíceis aumentam a perda. Nunca há "perda total permanente" no modo normal (evita frustração destrutiva), mas o risco é real o bastante para importar.
+
+---
+
+## 37. UI / UX
+
+### 37.1 Filosofia: Diegético primeiro
+A interface prioriza **imersão**: sempre que possível, informação vem do mundo/objetos, não de HUD flutuante. HUD mínima e contextual (aparece quando relevante, some quando não).
+
+### 37.2 Elementos
+- **Bússola:** item físico na mão (ou barra discreta no topo); a **bússola rubra** para o endgame.
+- **Mapa de Papel:** aberto na mão/na mesa de mapas; desenhado à mão, preenchido pela exploração; mancha e rasga no Mar de Sangue.
+- **Diário do Capitão:** missões, bestiário, lore, receitas, cartazes coletados, anotações — tudo em um livro folheável imersivo.
+- **Medidores de Sobrevivência:** ícones discretos (fome, sede, temperatura, stamina, oxigênio no mergulho) que só se destacam quando críticos; reforçados por feedback do personagem (respiração, tremor, comentário) e da tela (bordas).
+- **Estado do Barco:** ao leme, um "painel" diegético mostra dano por seção, velas, e trim (equilíbrio).
+- **Direção do Vento:** bandeira/flâmula no mastro + seta sutil; leitura natural.
+- **Previsão de Clima:** via sino de tempestade, céu, e Cartógrafo — não um "app de tempo".
+- **Profundidade/Oxigênio (mergulho):** HUD de mergulho minimalista (profundímetro, ar) só debaixo d'água.
+- **Reputação/Fama:** consultável no Diário; sentida no mundo (reações de NPC).
+- **Cartazes Interativos:** ler/arrancar no mundo, colecionar no Diário.
+- **Inventário:** grade organizável por bolsas/baús/porão, com peso/volume visíveis.
+
+### 37.3 Feedback e Acessibilidade
+- **Telegrafia clara** de todo perigo (visual + sonoro + comentário) — coerente com "punição justa".
+- **Modos de acessibilidade:** legendas, indicadores sonoros visuais (para o horror por som), opções de intensidade de tela-tremida/flash (importante no Mar de Sangue), remapeamento, ajuda de mira/manejo de vela, e um "modo história" que suaviza a sobrevivência.
+- **Onboarding diegético:** o tutorial é o Mar Inicial; dicas contextuais surgem no momento certo, sem paredes de texto.
+
+### 37.4 Controles
+Esquema pensado para gamepad e teclado/mouse: manejo de vela/leme intuitivo, roda de ações rápidas (comer, beber, curar, lanterna), ordens de tripulação por roda de comando, e alternância suave entre 1ª pessoa (tarefas/combate/mergulho) e 3ª pessoa (navegação/apreciação).
+
+---
+
+## 38. DIREÇÃO DE ARTE
+
+### 38.1 Visão Geral
+**3D estilizado-realista com textura artesanal (hand-painted meets PBR).** Formas legíveis e um pouco estilizadas; materiais ricos e realistas (madeira, metal, água, tecido). Nem cartoon puro, nem foto-realismo — um "realismo pintado" que envelhece bem e reforça o tom de conto marítimo sombrio.
+
+### 38.2 Paleta e Progressão de Cor (a cor conta a história)
+- **Mar Inicial / Arquipélago Verde:** azuis vibrantes, verdes tropicais, areia dourada, luz quente. Belo, convidativo, seguro.
+- **Costas Medievais:** tons terrosos, madeira, pedra, velas ocres; aconchego humano.
+- **Mar Cinzento:** dessaturado, névoa, azul-aço, branco-gelo; melancolia e frio.
+- **Abismo Azul / Fenda Negra:** azuis profundos → preto, cortados por bioluminescência (ciano, roxo, verde fantasmagórico); beleza alienígena e medo.
+- **Mar de Sangue:** vermelho dominante, escuro, névoa rubra, contraluz negra; horror total. A cor é o inimigo.
+A saturação e o calor **decaem** conforme o jogador se afunda no perigo — a paleta é um velocímetro de horror.
+
+### 38.3 Direção de Detalhe
+- **Madeira molhada brilhando na chuva**, marcas de uso, musgo, sal cristalizado nos cascos.
+- **Mar bonito e ameaçador:** água com profundidade real, espuma, translucidez em raso, negrume em fundo.
+- **Vilas medievais costeiras:** aconchegantes, funcionais, vividas (roupas no varal, redes, fumaça).
+- **Cartazes envelhecidos, xilogravura desbotada.**
+- **Lanternas quentes à noite** contra o azul-frio — o contraste emocional recorrente.
+- **Criaturas bioluminescentes** desenhadas para assombro e medo; silhuetas fortes e reconhecíveis.
+- **Mar de Sangue:** vermelho forte, névoa, formas orgânicas erradas, horror corporal sutil.
+- **Céus dramáticos e tempestades cinematográficas** — o céu é protagonista visual.
+
+### 38.4 Design de Criaturas (linguagem visual)
+Silhueta primeiro (reconhecível no escuro/à distância), coerência ecológica por zona (rasas = coloridas/naturais; fundas = pálidas/translúcidas/bioluminescentes; abissais = colossais/erradas), e escalonamento de horror (do fofo ao sublime ao aterrorizante). Sereias: bela iscas → revelação monstruosa (mandíbulas, olhos, proporções erradas).
+
+### 38.5 UI Visual
+Estética de "carta náutica e diário de bordo": papel, tinta, madeira, latão, cera de vela. Ícones desenhados à mão. Coerente com o mundo diegético.
+
+### 38.6 Iluminação
+Protagonista do tom: luz quente e segura nas vilas/convés ao entardecer; luz fria e difusa no Mar Cinzento; escuridão engolidora no abismo (a lanterna como bolha de vida); vermelho doentio no Mar de Sangue. Ciclo dia/noite e clima dirigem o humor de cada cena.
+
+---
+
+## 39. DIREÇÃO SONORA
+
+### 39.1 Filosofia
+Som é **50% do horror e 50% da imersão**. Em muitos momentos, o áudio conta o que a imagem esconde (a criatura que você ouve, mas não vê). Mixagem dinâmica que reage a região, clima, profundidade e Tensão.
+
+### 39.2 Paisagem Sonora (ambiente)
+- **Barco:** rangido do casco, madeira estalando, cordas retesando, vela estalando ao vento, água batendo no casco, passos no convés molhado.
+- **Clima:** vento (do sussurro ao uivo), chuva no convés/na água, trovões, granizo.
+- **Superfície viva:** gaivotas, sinos de vila, taverna barulhenta (música, risos, canecas), mercado, marteladas de ferreiro, ondas na praia.
+- **Combate:** canhões (o estrondo grave e o eco), estilhaços de madeira, aço contra aço, tiros de pólvora e o zunido do recuo, gritos de abordagem.
+- **Mergulho:** respiração ritmada (âncora emocional), som abafado subaquático, bolhas, o "silêncio pressurizado" do fundo, cliques e estalos distantes.
+- **Horror:** cantos de sereia (belos e errados), rugidos distantes de leviatã (graves que se sentem no peito), batidas no casco vindas de baixo, o **silêncio assustador do abismo** (quando o ambiente some, algo está perto), ecos imitando vozes conhecidas.
+
+### 39.3 Música (trilha adaptativa)
+- **Temas por região:** violões e violas de gamba calorosos no Mar Inicial; cordas melancólicas e coro etéreo no Mar Cinzento; drones e sinos submersos no Abismo; percussão orgânica, coro dissonante e cordas rasgadas no Mar de Sangue.
+- **Camadas dinâmicas:** a trilha adiciona/remove instrumentos conforme Tensão, combate, clima, descoberta. Calmaria = mínima/ambiente; perigo = crescendo; horror = anti-música (texturas, não melodias).
+- **Canções diegéticas:** shanties de taverna (com lore escondida), a "melodia" das sereias como leitmotif do horror que retorna transformado, o tema do Mar de Sangue anunciado por fragmentos ao longo do jogo (o jogador reconhece o pavor antes de chegar).
+
+### 39.4 Voz e Idioma
+Dublagem para NPCs-chave (Alaric, Brünn, Kael, Vale, Mira, Corvina, a Sereia, Nerin, Dax); resmungos/gritaria para tripulação e multidões; o **canto da sereia** como peça sonora central (produção especial). Suporte a legendas e a "idioma inventado" (a língua das correntes talassina) para lore atmosférica.
+
+### 39.5 Áudio 3D e Tecnologia
+Áudio posicional/3D essencial (localizar a criatura, o canhão, o perigo pelo som), oclusão (abafado sob a água/atrás do casco), reverb por espaço (caverna, taverna, abismo), e mixagem que "aperta" (compressão/filtros) em momentos de pânico para simular o foco do medo.
+
+---
+
+## 40. BIOMAS
+
+As 10 regiões como biomas jogáveis, cada uma com identidade mecânica, estética e sonora. (Cruzar com Seções 11, 24, 38, 39.)
+
+### 40.1 Mar Inicial — *Berço Azul*
+Águas azuis calmas, ilhas pequenas, peixes comuns, caranguejos, tartarugas, gaivotas, madeira flutuante, destroços simples, raros piratas fracos. **Função:** tutorial, sobrevivência gentil, beleza que fisga.
+
+### 40.2 Arquipélago Verde — *As Ilhas Fartas*
+Ilhas tropicais com frutas, cocos, animais (javalis, macacos, papagaios), vilas pequenas, praias, cavernas, comerciantes. **Função:** expansão, primeiro comércio, fartura de recursos.
+
+### 40.3 Costas Medievais — *O Coração Habitado*
+Vilas maiores, docas, ferreiros, tavernas, mercados, guardas, murais de contratos e cartazes, estaleiros, rumores. **Função:** hub social, missões, reputação, upgrades.
+
+### 40.4 Mar dos Corsários — *Águas Sem Lei*
+Dominado por piratas de todos os arquétipos; frotas; covis; mercado negro. **Função:** desafio de combate naval, o caminho pirata, tensão constante.
+
+### 40.5 Rota da Marinha — *Sob a Coroa Salgada*
+Patrulhada por frotas, com fortes e postos; lei, inspeção, ordem. **Função:** sistema de crime/lei, aliança com a Marinha, contraste com o Mar dos Corsários.
+
+### 40.6 Ilhas Selvagens — *O Verde Faminto*
+Ilhas grandes, florestas densas, predadores (lobos, ursos), ervas raras, minérios, ruínas menores, tribos isoladas. **Função:** exploração terrestre, recursos raros, culturas próprias, perigo em terra.
+
+### 40.7 Mar Cinzento — *A Névoa Fria*
+Frio, névoa, ondas fortes, baleias, enguias elétricas, tempestades frequentes, muitos naufrágios, monstros de média profundidade. **Função:** virada de tom (melancolia/horror inicial), sobrevivência térmica, primeiros grandes mistérios.
+
+### 40.8 Abismo Azul — *A Luz que Morre*
+O oceano fica muito fundo; a luz some; peixes grandes, bioluminescência, ruínas antigas, pressão perigosa, sons de algo enorme. **Função:** progressão de mergulho profundo, arqueologia talassina, horror crescente.
+
+### 40.9 Fenda Negra — *O Terror Submerso*
+Criaturas bizarras, leviatãs menores, peixes cegos gigantes, tentáculos, estruturas impossíveis. **Função:** ápice do horror pré-endgame, teste de nervos e equipamento abissal.
+
+### 40.10 Mar de Sangue — *A Ferida do Mundo*
+A região lendária (Seção 25). **Função:** endgame, clímax, finais.
+
+### 40.11 Transições e Fronteiras
+As regiões não têm "paredes": elas **sangram** umas nas outras (o azul esfria virando cinza; o cinza escurece virando abismo). Sinais ambientais avisam a mudança de região/perigo (cor da água, temperatura, fauna, som, comportamento da bússola). Cruzar uma fronteira profunda é sempre um momento de tensão deliberado.
+
+---
 <!--APPEND-->
