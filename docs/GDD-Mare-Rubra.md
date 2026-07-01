@@ -2097,4 +2097,433 @@ Cada jogador pode assumir postos dinamicamente: **Capitão/Leme**, **Artilharia*
 O co-op multiplica a rejogabilidade e o boca-a-boca (clips de tempestades e leviatãs com amigos vendem o jogo). Mas exige uma base single-player sólida e "multiplayer-aware" (Seção 57.6). Fazer certo depois > fazer mal no lançamento.
 
 ---
-<!--APPEND-->
+# APÊNDICES
+
+Material complementar de produção: glossário, exemplos de sessão, fichas preenchidas, tabelas de referência, extratos de lore e catálogos expandidos. Servem de referência prática para a equipe de desenvolvimento.
+
+---
+
+## APÊNDICE A — GLOSSÁRIO DO CINTURÃO DE MARÉ
+
+Vocabulário do mundo, para coesão de escrita, dublagem e localização.
+
+### A.1 Geografia e Mundo
+- **Cinturão de Maré:** o mundo do jogo; oceano vasto com arquipélagos, sem continente conhecido.
+- **Mar de Sangue:** a região lendária e vermelha do endgame; "a Ferida do Mundo".
+- **A Fenda que Sangra:** a ferida no fundo por onde a entidade sangra para o mar; coração do endgame.
+- **Borda Rubra:** a fronteira/entrada do Mar de Sangue.
+- **Águas Livres:** qualquer mar sem lei nem selo; jargão pirata.
+- **Ilha-Âncora:** ilha feita à mão (com lore/chefe), oposto das ilhas semiprocedurais.
+- **O Fundo:** eufemismo para o abismo e o que vive nele; "ir pro Fundo" = morrer/enlouquecer.
+
+### A.2 Facções e Sociedade
+- **Coroa Salgada:** a autoridade marítima; a Marinha é seu braço.
+- **Irmandade da Âncora Partida:** a confederação pirata.
+- **A Rede das Correntes:** a Guilda dos Mercadores.
+- **A Ordem do Arpão:** os Caçadores de Leviatãs.
+- **Culto da Maré Rubra / Os Que Sangram pelo Mar:** a seita do horror.
+- **Talassinos:** a civilização antiga afogada; "os ouvintes do mar".
+- **Coroas Salgadas:** a moeda (sal prensado + metal).
+
+### A.3 Gíria de Marinheiro (para diálogo e sabor)
+- **"Pernas de mar":** habilidade de não enjoar; veterania.
+- **"Beber do salgado":** morrer afogado.
+- **"Ouvir o Fundo":** enlouquecer pela influência da maré/sereia.
+- **"Vela no horizonte":** perigo/oportunidade se aproximando.
+- **"Cravar a bandeira":** declarar-se (facção) abertamente.
+- **"Maré vermelha":** presságio de desgraça; antiga maldição.
+- **"Dar de comer à sereia" / "virar papinha de sereia":** morrer no Mar de Sangue despreparado.
+- **"Coração de Carvalho":** um barco/marinheiro que aguenta tudo (também nome do Navio Médio).
+- **"Barlavento" / "Sotavento":** lados de vento (a favor/contra) — tática naval.
+- **"Bordejar":** ziguezaguear contra o vento.
+
+### A.4 Termos de Sistema (para a equipe)
+- **Tensão:** o medidor de medo/sanidade marítima (motor do horror).
+- **Heat:** o nível de procurado do jogador junto à Marinha.
+- **Condição de Capitão:** o buff de bem-estar (alimentado+descansado+aquecido).
+- **Ficha de Bestiário:** o template de dados de cada criatura.
+- **Diretor:** o subsistema que orquestra eventos dinâmicos.
+- **Sino de Ruptura / Anti-Sereia / Bússola Rubra / Mapa de Sangue / Metal Abissal:** o "kit de endgame".
+
+---
+
+## APÊNDICE B — "UM DIA NA VIDA" (sessões de exemplo por fase)
+
+Passeios narrativos que ilustram o jogo em cada estágio, úteis para alinhar visão e para material de marketing/demo.
+
+### B.1 A Primeira Manhã (Mar Inicial — Hora 1)
+O jogador acorda na jangada ao raiar do sol. O medidor de sede pisca. Não há vento; ele rema até uma tábua flutuante e a puxa com o gancho. Uma gaivota grita. Ele avista a Ilhota do Coco Torto. Rema até lá, escorrega na areia molhada, encontra um coco (bebe — a sede alivia, um pequeno alívio quase emocionante), colhe fibra e madeira. Um caranguejo o belisca; ele o mata com a faca enferrujada e o grelha numa fogueirinha na praia. Nuvens se juntam. Ele volta correndo à jangada e, sob a primeira garoa, posiciona um barril improvisado para coletar água. A garoa vira chuva. Ele se abriga sob um pano, tremendo (temperatura caindo), assistindo o barril encher — sobrevivência é isso: pequenas vitórias contra um mar imenso. **Emoção-alvo: vulnerabilidade e ternura.**
+
+### B.2 O Primeiro Porto (Costas Medievais — Hora 8)
+Agora num bote de pesca com uma vela de verdade, o jogador chega a Porto Maré-Mansa ao entardecer. Lanternas quentes acendem nas docas. Ele atraca, vende peixe defumado no mercado, compra pregos e uma corda no ferreiro. Na taverna, música e risos; um marinheiro bêbado conta que "o Barba-de-Ferro anda saqueando ao amanhecer". No mural, um cartaz: o rosto envelhecido de Barba-de-Ferro, recompensa em coroas salgadas. O jogador arranca o cartaz, guarda no Diário. Conhece Alaric, o cartógrafo, que empalidece ao ver o mapa rasgado do jogador. "Onde você conseguiu isso?" **Emoção-alvo: pertencimento e mistério.**
+
+### B.3 A Primeira Tempestade de Verdade (Mar Cinzento — Hora 25)
+Escuna pequena, primeira cabine. O céu ao norte é uma parede negra; o sino de tempestade badala. O jogador recolhe metade da vela, amarra os barris, segura o leme. Ondas grandes erguem e jogam o barco; a chuva mascara os sons; um raio ilumina — velas piratas! O Açougueiro caça na neblina. O jogador escolhe fugir a favor do vento, baldeando um rombo, o coração na garganta. Um vulto passa sob o casco. Ele não olha. Só rema o leme e reza ao Mar Provedor. **Emoção-alvo: adrenalina e terror gerenciável.**
+
+### B.4 A Descida (Abismo Azul — Hora 45)
+Caravela de exploração ancorada sobre uma ruína talassina. O jogador equipa o traje de pressão e a lanterna abissal, respira fundo, e desce pela corrente do sino de mergulho. A luz solar some aos poucos; o azul vira breu; a respiração ecoa. Colunas de pedra pálida surgem — uma cidade afogada. Bioluminescência roxa. Um som grave, distante, enorme. Ele apaga a lanterna por um instante (o predador-que-segue-a-luz ronda) e avança no escuro pela memória, tateando até um cofre talassino: uma relíquia e um fragmento de mapa. A Tensão está alta; ele vê um vulto que talvez não exista. O ar acaba. Ele sobe, e a silhueta da caravela contra a superfície nunca pareceu tão acolhedora. **Emoção-alvo: assombro e horror sublime.**
+
+### B.5 A Vigília (limiar do Mar de Sangue — Hora 80+)
+"A Rubra-Vigília" está pronta: casco de metal abissal, velas tratadas, lanternas anti-sereia acesas, canhões abissais carregados, tripulação de elite em seus postos, a Bússola Rubra apontando para o vermelho. Nerin, a sobrevivente, sussurra no cais: "Você vai ouvir a sua mãe chamar. Não é ela." O jogador crava a bandeira, aponta a proa para a névoa escarlate. As primeiras notas de um canto distante chegam com o vento. A tripulação silencia. O horizonte sangra. **Emoção-alvo: coragem no limiar do abismo.**
+
+---
+
+## APÊNDICE C — FICHAS DE BESTIÁRIO PREENCHIDAS (exemplos-modelo)
+
+Exemplos completos do template da Seção 24.7, para guiar a produção do bestiário inteiro.
+
+### C.1 Ficha: **Tubarão-cinza (Corta-maré)**
+- **Zona:** média profundidade (superfície de águas médias).
+- **Comportamento:** predador; caça por sangue/agitação; testa antes de investir.
+- **Percepção:** sangue (forte), vibração/agitação (média), visão (média).
+- **Ataque:** investida com mordida; circula a presa; ataca nadadores e reboque baixo.
+- **Fraqueza:** focinho (atordoa ao golpear); perde interesse se a presa fica imóvel e não sangra.
+- **Espólio:** couro de tubarão (roupas/trajes), 3–5 dentes (armas/troféu/isca), óleo (lanterna/combustível), barbatana (comida rara/comércio).
+- **Valor de Troféu:** médio.
+- **Tensão que provoca:** média (a barbatana cortando a superfície é um clássico do medo).
+- **Lore do Diário:** *"O primeiro predador que ensina o mergulhador a temer a própria água. Onde há um, há sangue; onde há sangue, há muitos."*
+
+### C.2 Ficha: **Predador-que-segue-a-luz (Faminto-pálido)**
+- **Zona:** profundidade escura / Fenda Negra.
+- **Comportamento:** predador emboscador; persegue obstinadamente qualquer fonte de luz.
+- **Percepção:** luz (extrema — cego para o resto), som (baixa), vibração (média).
+- **Ataque:** bote silencioso do escuro em direção à luz; agarra e arrasta.
+- **Fraqueza:** a própria fixação — apagar toda a luz o desorienta e ele perde a presa; vulnerável quando confuso no escuro (mas então você também está cego).
+- **Espólio:** olho fosforescente (lanterna abissal/alquimia), pele translúcida (camuflagem/alquimia), sangue abissal (pouco).
+- **Valor de Troféu:** alto (difícil de caçar sem luz).
+- **Tensão que provoca:** muito alta (obriga a mergulhar no breu voluntariamente).
+- **Lore do Diário:** *"Ele não quer você. Quer a sua luz. E você precisa da luz para viver aqui embaixo. Escolha."*
+
+### C.3 Ficha: **Sereia de Véu Negro** (quase-chefe/NPC)
+- **Zona:** Fenda Negra → Mar de Sangue.
+- **Comportamento:** manipuladora predadora; inteligente; usa canto e ilusão; foge se sobrepujada (retorna transformada).
+- **Percepção:** som/voz (ela ouve seus pensamentos, na lore), Tensão do jogador (se alimenta do medo), luz (evita a anti-sereia).
+- **Ataque:** Canto (dispara Tensão, atrai o barco/nadador), Ilusão (distorce a arena, planta falsas imagens), e a Revelação (forma monstruosa: mandíbulas duplas, garras, investida no convés).
+- **Fraqueza:** lanterna/revestimento anti-sereia (quebram o canto), tintura anti-medo (protege a mente), silêncio (não escutar — recolher velas, remo, cera), munição/arpão abissal (na forma revelada).
+- **Espólio:** Voz de Véu Negro (item lendário/final), escama de sereia lendária, lágrima abissal.
+- **Valor de Troféu:** lendário.
+- **Tensão que provoca:** máxima.
+- **Lore do Diário:** *"Ela sabe o nome de quem você perdeu. Vai usá-lo. Não é ela. Não é ela. Não é ela."*
+
+### C.4 Ficha: **Baleia-do-Cinzento (Grão-Cantora)**
+- **Zona:** Mar Cinzento (superfície/média).
+- **Comportamento:** passiva/majestosa; migra; canta (som ambiente belo, não hostil).
+- **Percepção:** som (alta), presença (evita barcos agressivos).
+- **Ataque:** nenhum (só perigo acidental pelo tamanho/cauda se acuada).
+- **Espólio (se caçada — escolha moral):** muito óleo (o mais valioso), muita carne, osso (material/estrutura), âmbar-do-mar (raro). Caçá-la afeta reputação com Caçadores (+) e alguns Povos (−).
+- **Valor de Troféu:** alto (e moralmente pesado).
+- **Tensão que provoca:** nenhuma (na verdade, reduz — é um momento de paz/assombro).
+- **Lore do Diário:** *"Ela cantava antes de nós e cantará depois. Matá-la enche o porão e esvazia algo dentro de você."*
+
+---
+## APÊNDICE D — TABELAS DE REFERÊNCIA E BALANCEAMENTO (valores-semente)
+
+Valores **iniciais de referência** para a equipe começar o balanceamento (tudo ajustável via dados — Seção 59.4). Unidades in-game.
+
+### D.1 Medidores de Sobrevivência (drenagem base, em pontos/minuto de jogo, escala 0–100)
+| Medidor | Drenagem parada | Em esforço | Modificadores fortes |
+|---|---|---|---|
+| Fome | 0,4 | 0,8 | frio (+50%), cura ativa (+) |
+| Sede | 0,6 | 1,2 | calor (+80%), esforço/sol (+) |
+| Stamina | regenera parada | esvazia em ~8s de corrida | fome/sede baixam o teto |
+| Fadiga | +0,3 | +0,5 | noite acordado (+), só zera dormindo |
+| Temperatura | tende ao ambiente | — | roupa, fogo, umidade, região |
+| Oxigênio | — | ~60–90s de fôlego nu | pulmão/tanque/poção estendem |
+| Tensão | tende a cair devagar | sobe por gatilho | luz/companhia (−), abismo/canto (+) |
+
+**Faixas de dano:** cada medidor crítico (<10) causa perda de HP de ~0,5–1,5/min, escalando com a região. Nunca instantâneo (exceto afogamento e pressão sem equipamento, que são rápidos e telegrafados).
+
+### D.2 Progressão de Barco (custo relativo aproximado — em "coroas + recursos-chave")
+| Classe | Custo relativo | Recurso-gate | Desbloqueia |
+|---|---|---|---|
+| 1. Jangada | inicial | — | remo, 1 slot |
+| 2. Bote | baixo | madeira | vela, 3 slots, rede |
+| 3. Veleiro Leve | baixo-médio | madeira nobre | velocidade, forja pequena |
+| 4. Escuna | médio | ferro | cabine, estabilidade |
+| 5. Chalupa Armada | médio | ferro + pólvora | 1º canhão, amuradas |
+| 6. Navio Médio | médio-alto | aço + carvalho-do-mar | casa completa, tripulação |
+| 7. Caravela | alto | cristal marinho | mergulho, casco reforçado |
+| 8. Galeão de Guerra | alto | muito ferro/aço | bordadas múltiplas |
+| 9. Nau Abissal | muito alto | metal abissal (parcial) | pressão, sino de ruptura |
+| 10. Rubra-Vigília | ápice | metal abissal pleno + relíquias | anti-sereia, Mar de Sangue |
+
+### D.3 Zonas de Profundidade (pressão × equipamento)
+| Camada | Prof. relativa | Equip. mínimo | Ameaça |
+|---|---|---|---|
+| Recife raso | 0–15m | fôlego nu | leve |
+| Média | 15–40m | máscara + tanque primitivo | tubarões, moréias |
+| Escuro inicial | 40–80m | roupa reforçada | peixe-cego, lula |
+| Abismo Azul | 80–200m | equip. de pressão + lanterna | predador-da-luz, leviatã-menor |
+| Fenda Negra | 200–400m | armadura abissal | horror, tentáculos |
+| Fundo da Fenda | 400m+ | traje rubro | entidade, colossos |
+
+### D.4 Economia (preços-semente por região, item comum "peixe defumado x1")
+- Vila pesqueira (oferta alta): venda baixa / compra barata.
+- Ilha vulcânica (sem pesca): venda alta / compra cara.
+- Porto grande: preço médio + variação por evento (festival/escassez).
+- Regra: **spread de ~2–4×** entre regiões extremas para viabilizar rotas comerciais lucrativas mas trabalhosas.
+
+### D.5 Curva de Recompensa de Cartazes
+| Perigo | Recompensa relativa | Região típica |
+|---|---|---|
+| ★ | 1× | Mar Inicial/Verde |
+| ★★ | 3× | Costas/Corsários |
+| ★★★ | 8× | Cinzento |
+| ★★★★ | 20× | Abismo/Fenda |
+| ★★★★★ | 50×+ (únicos) | endgame/lendários |
+
+### D.6 Diretrizes de Ritmo (o "metrônomo" tensão/alívio)
+- Nenhum trecho de tensão máxima deve durar > ~5–8 min sem uma janela de alívio/escolha.
+- Nenhum trecho de calmaria total deve durar > ~10 min sem um novo gancho (evento, descoberta, objetivo).
+- A cada nova região, 1 "momento-postal" de assombro e 1 "momento-susto" de horror nos primeiros minutos, para fixar o tom.
+
+---
+
+## APÊNDICE E — EXTRATOS DE LORE (documentos in-game)
+
+Textos encontráveis no mundo (garrafas, ruínas, diários de náufragos, tábuas talassinas). Servem de lore ambiental e de referência de tom para os escritores. São **diegéticos** — o jogador os lê no Diário.
+
+### E.1 Do Diário do Explorador Anterior (dono original do mapa)
+> *"Dia 61. Alaric me avisou. Eu ri dele. Hoje não rio. A água ficou morna e depois vermelha, e a bússola começou a girar procurando um norte que não existe mais. Ouvi minha irmã me chamar do mar. Ela morreu há dez anos. Tapei os ouvidos e remei. Rasguei o mapa no ponto onde ela apareceu e escrevi a única palavra honesta que me restava: Não."*
+
+### E.2 Tábua Talassina (traduzida pelo Cartógrafo)
+> *"Nós ouvimos o Coração no Fundo e pensamos que ouvir era conhecer, e conhecer era comandar. Abrimos a porta para provar que éramos donos da casa. A casa nos engoliu. Que estas pedras afogadas digam ao próximo tolo: o mar não tem dono. O mar tem fome."*
+
+### E.3 Ordem Selada da Coroa Salgada (documento roubável)
+> *"Por decreto do Almirantado: toda menção à Maré Rubra é sedição. Nenhum sobrevivente da Fronteira Vermelha deve falar. Nenhum mapa da Fenda deve circular. O povo teme o que compreende; que temam apenas os piratas, e não o Fundo. Queimem os cartazes da Sereia. Enterrem os relatos. A ordem se mantém sobre o silêncio."* — Selo do Almirante [ilegível]
+
+### E.4 Panfleto do Culto da Maré Rubra
+> *"O mundo velho apodrece. A Mãe Vermelha não é o fim — é o parto. Ela sangra para que o mar renasça limpo. Não tema a maré: ofereça-se a ela, e seja o primeiro do novo mundo. Os que se afogam por medo perecem; os que se afogam por amor, acordam."*
+
+### E.5 Canção de Taverna: "A Última Vela" (shanty, com lore escondida)
+> *"Ó, içai a última vela, rapazes, / que o cinza vira breu; / lá embaixo canta a dama / do véu que Deus perdeu. / Não responda ao nome, filho, / não olhe pro vermelho a arder — / que o mar que te deu o berço / é o mesmo que quer te comer."*
+
+### E.6 Bilhete de Nerin (a sobrevivente)
+> *"Se você está lendo isto, você tem o mapa. Então já é tarde para eu te convencer a queimá-lo. Só te peço três coisas: leve gente que você ama e mantenha-os vivos, porque a moral é o seu casco de verdade. Não confie na voz mais bonita. E marque o caminho de volta antes de entrar — porque lá dentro, o vermelho apaga a memória de que existe um lado de fora."*
+
+### E.7 Inscrição na Proa de um Destroço Antigo
+> *"Aqui jaz o 'Sempre-Voltarei'. Voltou nove vezes. Na décima, a maré ficou vermelha."*
+
+---
+
+## APÊNDICE F — CATÁLOGO EXPANDIDO DE ILHAS NOMEADAS
+
+Referência de conteúdo à mão, para dar textura ao mundo (complementa a Seção 11.3).
+
+### F.1 Mar Inicial / Arquipélago Verde
+- **Ilhota do Coco Torto:** tutorial suave; palmeira icônica dobrada; náufrago amigável (o pescador que te resgatou), primeiro cartaz.
+- **Praia dos Cacos:** cheia de destroços simples; boa para sucata inicial; caranguejos.
+- **Ilha das Mil Gaivotas:** penhascos com ninhos (ovos raros), farol antigo apagável/acendível (marco de navegação), vista da região.
+- **Enseada da Fruta-Doce:** mangueiras e água farta; vila minúscula amigável; ervas de cura básicas.
+- **Recife Coralino:** primeiro grande ponto de mergulho raso (pérolas, coral, tubarão-jovem).
+
+### F.2 Costas Medievais / Rota da Marinha
+- **Porto Maré-Mansa:** o primeiro grande hub; docas, taverna "A Âncora Rachada", ferreiro, Alaric o cartógrafo.
+- **Forte Sal-e-Ferro:** QG regional da Marinha; entrega de recompensas, inspeção, Capitã Vale.
+- **Vila Rede-Cheia:** economia pesqueira (peixe barato); festival de pesca sazonal.
+- **Aldeia Pedra-Torta:** vila de pedra num penhasco; estaleiro que faz cascos reforçados; mercado de esquemas.
+
+### F.3 Mar dos Corsários / Ilhas Selvagens
+- **Enseada da Âncora Partida:** covil pirata, base de Mira das Marés; mercado negro; hostil/negociável por reputação.
+- **Ilha Facão:** ilha de floresta densa; madeira nobre, ursos, ervas raras; ruína menor; tribo isolada dos "Filhos do Facão".
+- **Caldeira Negra:** ilha vulcânica; obsidiana, enxofre, forja natural; Brünn, a ferreira; calor extremo.
+- **Baía dos Enforcados:** ilha pirata sombria; forca no cais; contrabando pesado; Jonas Sem-Bandeira aparece aqui.
+
+### F.4 Mar Cinzento / Abismo Azul
+- **Sussurros:** vila amaldiçoada/desaparecida na névoa; mistério central do horror inicial; o Açougueiro ronda.
+- **Ilha Quebra-Gelo:** fria, focas, lobos, madeira de coníferas; abrigo no inverno; naufrágios encalhados.
+- **O Altar Afogado:** ilha com ruínas talassinas + entrada para a cidade submersa; presença do Culto; lore central.
+- **Ponto Cego:** ilhota-farol sobre o Abismo Azul; base de mergulho profundo; onde Kael, o Arpoador, monta guarda.
+
+### F.5 Fenda Negra / Mar de Sangue
+- **A Boca:** fenda geográfica na superfície que "respira"; entrada para a Fenda Negra; sons colossais.
+- **Recife dos Ossos:** ilhota de coral e ossos no limiar rubro; Nerin, a sobrevivente, é encontrada por perto.
+- **Coração Rubro:** a "ilha" orgânica pulsante no fundo do Mar de Sangue; guarida da entidade final; recursos abissais únicos.
+- **As Velas Petrificadas:** cemitério de frotas inteiras cristalizadas em vermelho; labirinto de destroços antigos; espólio lendário e perigo máximo.
+
+---
+
+## APÊNDICE G — FAQ DE DESIGN (perguntas de pitch e produção)
+
+Antecipa dúvidas de investidores, publishers e da própria equipe, alinhando a visão.
+
+**P: O que torna este jogo diferente dos outros de sobrevivência oceânica?**
+R: Três coisas que ninguém combina: (1) um barco que é veleiro de verdade com física de vento/ondas E base modular construível; (2) uma progressão de horror vertical que culmina numa zona lendária temática (o Mar de Sangue vermelho); (3) um mundo político-pirata vivo com facções, cartazes e Marinha reativa. É Raft + Subnautica + a fantasia de um mundo pirata, forjados numa identidade própria e sombria.
+
+**P: O horror não afasta o público casual da sobrevivência?**
+R: Não, porque o horror é **gradual e opcional em ritmo**. As primeiras horas são belas, calmas e acolhedoras. O jogador só encontra o terror quando escolhe ir mais fundo, e sempre com aviso. Há também um "modo história" que suaviza a sobrevivência para focar na aventura.
+
+**P: Como evitar que a sobrevivência vire uma planilha chata?**
+R: Pilar 1 e Apêndice D: pressão constante, punição justa, preparo sempre possível. Medidores telegrafados, soluções craftáveis para todo perigo, e um buff de recompensa (Condição de Capitão) por jogar bem. A sobrevivência serve à tensão, nunca ao tédio.
+
+**P: Qual é o gancho de venda de 10 segundos (o trailer)?**
+R: Um barquinho frágil ao pôr do sol → o jogador constrói, luta, mergulha, cresce → e no clímax, aponta um navio de guerra blindado para um horizonte que sangra vermelho, enquanto um canto de sereia sobe na trilha. "Construa o navio dos seus sonhos para navegar até o pesadelo que quer te engolir."
+
+**P: Single-player ou multiplayer?**
+R: Single-player robusto primeiro (o jogo é completo e ótimo sozinho, com tripulação de IA). Co-op de tripulação vem como grande atualização pós-lançamento (Seção 60), construído sobre uma base "multiplayer-aware".
+
+**P: Qual o maior risco do projeto?**
+R: Escopo (Seção 57.7), não tecnologia. A mitigação é institucional: vertical slice → MVP → cortar sem dó o que não serve os pilares. Um jogo menor e polido vence um jogo gigante e quebrado.
+
+**P: Por que o jogador vai voltar depois de terminar?**
+R: Múltiplos finais (10) que refletem escolhas, New Game+, rejogar por outra facção/reputação, caçar todos os chefes/bestiário, co-op com amigos, e DLCs que expandem o mundo. E porque o Mar de Sangue é o tipo de lugar que o jogador quer revisitar melhor preparado.
+
+**P: Qual é o coração emocional, em uma frase?**
+R: O amor por um barco frágil que você transformou em lar, e a coragem de apontá-lo para o abismo mesmo sabendo o que há lá.
+
+---
+
+## FECHAMENTO
+
+*Maré Rubra: Sobreviventes do Abismo* é, em sua essência, sobre a relação entre a fragilidade humana e a imensidão viva do oceano. Começa com um remo velho e uma faca enferrujada; termina com um capitão diante de uma entidade antiga, cercado por uma tripulação que ama, sobre um navio que construiu prego a prego. Entre esses dois pontos está tudo o que este documento descreve: a sede e a chuva, o vento e a vela, o comércio e a pilhagem, a lei e o crime, a luz da lanterna e o breu do abismo, a beleza de um mar espelhado e o horror de um mar vermelho.
+
+Se cada capítulo deste GDD serviu a um dos dez pilares, e se cada sistema respondeu à pergunta *"isto faz o jogador se sentir frágil, livre e ousado?"*, então o documento cumpriu seu papel. O resto é construir — vertical slice primeiro, cortar sem dó, playtest sem trégua, e nunca esquecer que, no fim, o jogador precisa sentir o balanço do barco sob os pés, o medo de mergulhar fundo, e a tentação irresistível daquele ponto vermelho no mapa rasgado, onde alguém, um dia, escreveu apenas: **"Não."**
+
+## APÊNDICE H — MATRIZ DE INTERAÇÃO DE SISTEMAS
+
+O que faz *Maré Rubra* sentir-se vivo é que os sistemas **conversam entre si**. Esta matriz documenta as interações-chave, para que a equipe preserve essa teia durante a implementação (e não construa sistemas em silos).
+
+### H.1 Clima × Tudo
+- **Clima × Sobrevivência:** chuva enche água e baixa temperatura; sol acelera sede; frio pede fogo/roupa.
+- **Clima × Barco:** vento move a vela; tempestade danifica casco/velas/derruba itens; raio incendeia o mastro.
+- **Clima × Combate:** tempestade piora mira de canhão/pólvora; neblina esconde emboscadas; convés molhado causa escorregões.
+- **Clima × Criaturas:** tempestade agita predadores; o monstro-de-tempestade só emerge sob raios.
+- **Clima × Pirataria:** o Oportunista de Tempestade ataca a vítima sobrecarregada.
+- **Clima × Mergulho:** mar agitado torna a entrada/saída perigosa.
+
+### H.2 Luz × Horror
+- Lanterna revela o fundo, mas **atrai** o predador-da-luz e assusta menos criaturas tímidas.
+- Apagar a luz esconde do predador, mas cega o jogador e **dispara a Tensão**.
+- A lanterna anti-sereia quebra o canto mas gasta recurso.
+- Vilas iluminadas à noite = alívio de Tensão; abismo escuro = Tensão máxima.
+
+### H.3 Som × Percepção
+- Motor/canhão/tiro/batida atraem criaturas e patrulhas.
+- Silêncio (vela recolhida, remo, âncora) esconde — mas o silêncio no abismo é aterrorizante.
+- O imitador-de-som usa vozes conhecidas; o canto de sereia mascara perigo real.
+
+### H.4 Reputação × Mundo
+- Fama define preços, missões disponíveis, quem ataca/ajuda, se a vila abre o portão ou toca o alarme.
+- Crime gera Heat → cartaz do jogador → caçadores de recompensa → hostilidade da Marinha.
+- Aliança com uma facção fecha portas em outra (não dá para agradar todos).
+
+### H.5 Tripulação × Sobrevivência × Horror
+- Tripulantes têm fome/sede/moral/medo; cuidar deles é sobrevivência social.
+- Moral alta melhora combate/reparo; moral baixa → pânico → motim.
+- No Mar de Sangue, a moral é o "casco de verdade" (Nerin): tripulação fraca desmorona sob o canto.
+
+### H.6 Barco × Peso × Física
+- Carga comercial pesa → mais lento/instável, mas mais lucro; risco de pilhagem.
+- Módulos altos/pesados sobem o centro de gravidade → risco de adernar em ondas.
+- Dano localizado cria decisões táticas (reparar rombo vs. recarregar canhão).
+
+### H.7 Estações × Economia × Ecologia
+- Inverno: comida cara/escassa, mar cruel, predadores famintos, baleias no frio.
+- Verão: comida estraga rápido, piratas ativos, mergulho ótimo.
+- Preços e fauna mudam com a estação, criando janelas de oportunidade/risco.
+
+### H.8 O Princípio Emergente
+Nenhum sistema é uma ilha. O melhor momento de *Maré Rubra* é aquele que **nenhum designer roteirizou**: uma tempestade que atrai piratas enquanto um leviatã passa por baixo e a tripulação começa a entrar em pânico e o rombo no casco pede reparo e a lanterna anti-sereia está sem óleo. Projetar para a emergência é projetar as interações, não só os sistemas.
+
+---
+
+## APÊNDICE I — CHECKLIST DE PRODUÇÃO DE CONTEÚDO
+
+Guia prático de "quanto conteúdo" para dimensionar a equipe e o cronograma (metas de referência para a versão final, ajustáveis).
+
+### I.1 Metas de Volume (referência)
+- **Regiões:** 10 (com transições sangrando entre si).
+- **Ilhas-âncora à mão:** ~25–35 (nomeadas, com lore/POI/às vezes chefe).
+- **Templates de ilha semiprocedural:** ~8–12 biomas × variações.
+- **Vilas à mão:** ~10–15 (por facção/região).
+- **Criaturas (bestiário):** ~50–70 espécies (do peixinho ao colosso).
+- **Chefes:** ~15 (marítimos, piratas, abissais) + 1 final multifásico.
+- **NPCs nomeados com arco:** ~12–15.
+- **Missões principais:** 15 (5 atos × 3).
+- **Moldes de missão secundária:** ~18 tipos + ~30–50 missões-âncora à mão.
+- **Itens:** ~200–300 (recursos, ferramentas, armas, trajes, consumíveis, valor).
+- **Receitas:** ~150–250.
+- **Módulos de barco:** ~40–60.
+- **Documentos de lore (extratos):** ~60–100 espalhados pelo mundo.
+- **Canções de taverna/shanties:** ~8–12.
+
+### I.2 Pipeline por Tipo de Conteúdo
+- **Criatura:** conceito → ficha de bestiário (dados) → modelo/anim → IA (comportamento/percepção/ataque) → drops/lore → playtest de Tensão.
+- **Ilha à mão:** design (lore/POI/recursos) → blockout → arte → povoamento (fauna/NPC/loot) → paisagem sonora → microclima → playtest.
+- **Missão:** premissa → objetivos → gatilhos/estados → recompensa/reputação → diálogo → teste de mundo aberto (fazer fora de ordem não deve quebrar).
+- **Item/Receita:** dado (tabela) → malha/ícone → integração em craft/economia/loot → balanceamento.
+
+### I.3 Prioridade de Produção (o que fazer primeiro)
+1. Núcleo sensorial (Fase 0): barco+oceano+clima.
+2. Loop de sobrevivência/craft/coleta.
+3. Uma região completa e polida (Mar Inicial) como "padrão-ouro" de qualidade.
+4. Replicar o padrão para as demais regiões, com a curva de horror crescente.
+5. Endgame (Mar de Sangue) por último — é o clímax e exige todos os outros sistemas prontos.
+
+### I.4 Definição de Qualidade por Peça
+Toda peça de conteúdo deve passar no teste: **serve a um pilar? tem identidade (nome/lore/sensação própria)? interage com outros sistemas? é telegrafada e justa? o jogador vai lembrar dela?** Se não, corta ou melhora. Quantidade nunca supera identidade — o Pilar 3 (identidade própria) vale para cada peça, não só para as ilhas.
+
+### I.5 Riscos de Conteúdo
+- **Enchimento genérico:** o maior inimigo do tom. Toda ilha/criatura/missão precisa de um "gancho" único.
+- **Inconsistência de tom:** a curva sedução→horror precisa de curadoria central (um "guardião do tom").
+- **Balanceamento de mundo aberto:** conteúdo feito fora de ordem — testar rotas de progressão não-lineares desde o Alpha.
+
+---
+
+## APÊNDICE J — RESUMO EXECUTIVO (uma página)
+
+**Título:** *Maré Rubra: Sobreviventes do Abismo.*
+**Gênero:** Sobrevivência 3D oceânica + exploração submarina + pirataria medieval-fantástica + horror de profundidade.
+**Perspectiva:** Híbrida (1ª pessoa em convés/mergulho/combate; 3ª pessoa em navegação).
+**Inspiração de sensação (não cópia):** a construção-de-lar sobre a água, a descida aterrorizante ao abismo, e o mundo pirata de mares crescentes — fundidos numa identidade própria e sombria.
+**Fantasia:** frágil, livre, ousado — o amor por um barco construído prego a prego e a coragem de apontá-lo para o abismo.
+**Núcleo:** navegar (vento/ondas/vela) + sobreviver (fome/sede/frio/oxigênio/medo) + construir (barco modular + craft profundo) + explorar (10 regiões, superfície e fundo) + o mundo político (facções/cartazes/Marinha/reputação).
+**Progressão:** da jangada frágil à fortaleza "Rubra-Vigília"; do fôlego nu no recife raso à armadura abissal na Fenda Negra; do náufrago anônimo à "Lenda do Mar de Sangue".
+**Endgame:** o Mar de Sangue — uma região lendária vermelha, com sereias monstruosas, leviatãs e uma entidade antiga; 10 finais que refletem as escolhas do jogador.
+**Diferenciais:** veleiro real + base modular; horror vertical temático; mundo pirata reativo; emergência entre sistemas; um oceano que é personagem e antagonista.
+**Pilares:** sobrevivência justa; o barco como personagem; ilhas com identidade; pirataria; clima determinante; exploração vertical; horror gradual; facções vivas; craft profundo; o Mar de Sangue como ápice.
+**Engine sugerida:** Unreal Engine 5 (oceano/iluminação/áudio de ponta); Unity 6 como alternativa para times menores.
+**Maior risco:** escopo — mitigado por vertical slice → MVP → cortes disciplinados.
+**Gancho de venda:** *"Construa o navio dos seus sonhos para navegar até o pesadelo que quer te engolir."*
+
+---
+
+## APÊNDICE K — FICHAS DE TRIPULAÇÃO (exemplos-modelo)
+
+Modelos preenchidos do sistema de tripulação (Seção 32.6), para guiar a escrita e a implementação. Cada tripulante tem: papel, atributos, história, gatilho de lealdade, reação ao Mar de Sangue e diálogo de assinatura.
+
+### K.1 **Doran, o Cozinheiro Manco**
+- **Papel:** Cozinheiro (comida/moral). Bônus: pratos rendem mais saciedade e um leve +moral à tripulação.
+- **Atributos:** habilidade alta (cozinha), combate baixo, lealdade média (cresce se bem tratado), medo médio.
+- **História:** ex-cozinheiro da Marinha que perdeu a perna e a fé numa batalha encoberta; sabe demais sobre a conspiração da Fronteira Vermelha.
+- **Gatilho de lealdade:** trazê-lo ingredientes raros; ouvir sua história sem julgá-lo.
+- **Reação ao Mar de Sangue:** relativamente firme (já viu o horror antes), mas cozinha em silêncio, o que assusta os outros.
+- **Diálogo:** *"Coma, capitão. Um homem faminto ouve a sereia mais alto. Barriga cheia, cabeça no lugar."*
+
+### K.2 **Sable, a Ex-Pirata**
+- **Papel:** Ex-Pirata (combate/mercado negro). Bônus: melhores preços no mercado negro, forte em abordagem.
+- **Atributos:** combate alto, habilidade média, lealdade **baixa e volátil** (testa o capitão), medo baixo.
+- **História:** desertou do bando de Mira das Marés; procurada pela Irmandade e pela Coroa; leal só a quem respeita força e palavra.
+- **Gatilho de lealdade:** manter promessas; não entregá-la à Marinha; deixá-la escolher lutar.
+- **Reação ao Mar de Sangue:** bravata na entrada, quebra perigosamente perto da entidade (pode ser a primeira a amotinar se a moral despencar).
+- **Diálogo:** *"Já traí capitães melhores que você por menos. Me dê um motivo pra não fazer de novo — e talvez eu fique."*
+
+### K.3 **Irmã Wren, a Sacerdotisa do Mar**
+- **Papel:** Sacerdote do Mar (moral/anti-medo). Bônus: reduz a Tensão da tripulação; rituais que dão pequenos buffs de coragem.
+- **Atributos:** habilidade (fé/cura) alta, combate baixo, lealdade alta, medo baixo (fé como armadura).
+- **História:** devota do Mar Provedor que teme a Mãe Vermelha; acredita que o jogador pode selar a fenda; sua fé é testada no vermelho.
+- **Gatilho de lealdade:** salvar vilas; destruir altares do Culto; não pactuar com o abismo.
+- **Reação ao Mar de Sangue:** a âncora moral da tripulação — reza, canta contra o canto, segura a moral. Se ela cair, todos caem.
+- **Diálogo:** *"O mar deu e o mar toma. Mas hoje, capitão, o mar não vai tomar você. Não enquanto eu cantar."*
+
+### K.4 Diretrizes de Sistema de Tripulação
+- **Recrutamento:** tavernas, resgates, missões; cada um com custo (ouro/favor) e condições.
+- **Manutenção:** comida, água, moral, salários; negligência → deserção/motim.
+- **Postos em combate:** IA ocupa canhões/reparo/velas/mergulho; o jogador dá ordens rápidas.
+- **Vínculo emergente:** os melhores momentos são a tripulação comentando o mundo, reagindo a vitórias/perdas, e a tensão de mantê-los vivos e sãos no vermelho.
+- **Permadeath opcional (modo difícil):** tripulantes podem morrer de vez, dando peso real a cada decisão.
+
+---
+
+*Fim do Documento Mestre de Design — v1.0. Total: 60 seções + 11 apêndices. O oceano espera.*
+
